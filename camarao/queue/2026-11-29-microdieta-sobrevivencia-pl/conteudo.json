@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-gigante-na-mao.jpg",
+   "editoria": "Pós-larva",
+   "manchete": "Duas pós-larvas do mesmo tamanho. <span class=\"hl\">Uma sobreviveu o dobro da outra.</span>",
+   "sub": "Berçário com 5 rações diferentes: o crescimento foi igual entre todas. A sobrevivência foi de 41% a 78%.",
+   "fonte": "Fonte: Barreto et al., Animals, 2026, doi:10.3390/ani16152413"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "01",
+   "manchete": "O peso <span class=\"hl\">mentiu</span>",
+   "corpo": "Berçário de 21 dias, <b>5 rações</b> diferentes na mesma pós-larva: peso final e ritmo de crescimento ficaram <b>iguais</b> entre todas, sem diferença estatística.",
+   "destaque": "Peso parecido não garante lote parecido. A sobrevivência conta a história que o peso esconde.",
+   "fonte": "Barreto et al., Animals, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "41% a <span class=\"hl\">78%</span>",
+   "corpo": "Mesmo peso final, sobrevivência bem diferente: <b>76,5%</b> com ração mista de peixe e lula, <b>78%</b> com farinha de krill, contra <b>41,5%</b> na ração só de farinha de peixe mais gordurosa.",
+   "destaque": "Quase o dobro de sobrevivência com o camarão do mesmo tamanho na balança.",
+   "fonte": "Barreto et al., Animals, 2026, Tabela 4"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "Gordura a <span class=\"hl\">mais</span> não ajuda",
+   "corpo": "Mesma farinha de peixe, só subindo a gordura de <b>14% para 16%</b>: sobrevivência caiu de <b>45,1% para 41,5%</b> e a conversão alimentar piorou para <b>1,2</b>, a pior do teste.",
+   "destaque": "Ração \"mais forte\" no rótulo pode custar sobrevivência no tanque.",
+   "fonte": "Barreto et al., Animals, 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "numero": "04",
+   "manchete": "A pergunta certa no <span class=\"hl\">berçário</span>",
+   "corpo": "As rações com maior sobrevivência também tiveram a melhor conversão alimentar: <b>FCR de 0,6 a 0,7</b>, contra <b>1,2</b> na pior. Pergunte ao fornecedor qual número ele mede: peso ou sobrevivência.",
+   "destaque": "Berçário bom é o que mede sobrevivência, não só o peso na régua.",
+   "fonte": "Barreto et al., Animals, 2026"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está o berçário do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
