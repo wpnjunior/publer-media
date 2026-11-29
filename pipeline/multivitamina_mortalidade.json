@@ -1,0 +1,48 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "vitpotes.jpg",
+   "editoria": "Prevenção",
+   "manchete": "Multivitamínico<br>todo dia não te faz<br><span class=\"hl\">viver mais</span>",
+   "sub": "O maior estudo já feito sobre o tema: <b>390 mil adultos</b>, mais de <b>20 anos</b> de acompanhamento — sem o benefício que todo mundo espera do potinho.",
+   "fonte": "Fonte: JAMA Network Open, 2024 (Loftfield et al., PMID 38922615)"
+  },
+  {
+   "foto": "bg_05.jpg",
+   "numero": "01",
+   "manchete": "Três estudos<br>viraram <span class=\"hl\">um só</span>",
+   "corpo": "Pesquisadores do <b>National Cancer Institute</b> (NIH) juntaram três grandes coortes americanas — quase <b>390 mil adultos</b> saudáveis — e seguiram quem tomava multivitamínico todo dia por mais de <b>20 anos</b>.",
+   "destaque": "NIH-AARP Diet and Health Study + PLCO (rastreio de câncer) + Agricultural Health Study. Publicado na JAMA Network Open, 2024."
+  },
+  {
+   "foto": "bg_03.jpg",
+   "numero": "02",
+   "manchete": "Resultado:<br><span class=\"hl\">nenhum ganho</span>",
+   "corpo": "Quem tomava multivitamínico todos os dias <b>não viveu mais</b> do que quem não tomava. Nos primeiros 12 anos de acompanhamento, o risco de morte ficou levemente <b>maior</b> em quem usava — não menor.",
+   "destaque": "Uso diário vs. não-diário, 12 primeiros anos: risco de morte por qualquer causa 4% maior (HR 1,04 · IC 95% 1,02–1,07)."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_04.jpg",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">o estudo</span>.",
+   "print": "/home/user/publer-media/pipeline/multivitamina_fonte.png",
+   "sub": "Publicado na <b>JAMA Network Open</b> (2024), assinado por pesquisadores do <b>National Cancer Institute</b>, parte do NIH."
+  },
+  {
+   "foto": "peri_brain.jpg",
+   "numero": "03",
+   "manchete": "Coração,<br>câncer, <span class=\"hl\">derrame</span>",
+   "corpo": "O resultado se repetiu nas causas específicas: nenhuma proteção extra contra doença cardíaca, câncer ou AVC em quem tomava multivitamínico todo dia.",
+   "destaque": "Doença cardíaca: risco 6% maior nos primeiros 12 anos (HR 1,06). Câncer e doença cerebrovascular: sem diferença que se sustente."
+  },
+  {
+   "foto": "bg_06.jpg",
+   "numero": "04",
+   "manchete": "Então pra que<br>serve o <span class=\"hl\">pote</span>?",
+   "corpo": "Multivitamínico não substitui comida de verdade — e não é a ferramenta certa pra quem já come bem. Ele continua fazendo sentido numa carência comprovada por exame, não por rotina.",
+   "fonte": "Fontes: Loftfield E et al., Multivitamin Use and Mortality Risk in 3 Prospective US Cohorts, JAMA Netw Open, 2024;7(6):e2418729, PMID 38922615 · National Cancer Institute (NIH), 2024. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
