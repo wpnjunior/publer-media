@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-despesca-monte.jpg",
+   "editoria": "Qualidade da água",
+   "manchete": "No berçário, <span class=\"hl\">a água mata antes do manejo.</span>",
+   "sub": "Biofloco com ozônio dobrou a sobrevivência da pós-larva: de 40% para 82%.",
+   "fonte": "Fonte: Liang et al., Fishes, 2025, doi:10.3390/fishes10050218"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "Amônia e nitrito <span class=\"hl\">caem juntos</span>",
+   "corpo": "Comparando com água clara sem tratamento, o berçário com biofloco e ozônio baixou a amônia total em <b>61%</b> e o nitrito em <b>78%</b>.",
+   "destaque": "Água limpa no berçário não é luxo: é a conta que decide quantas pós-larvas sobrevivem.",
+   "fonte": "Liang et al., Fishes, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "De 228 mil pra <span class=\"hl\">107</span>",
+   "corpo": "A contagem de Vibrio na água caiu de <b>228.885</b> para <b>107 UFC/mL</b> — queda de <b>99,5%</b> — com ozônio dosado dentro do sistema de biofloco.",
+   "destaque": "Desinfecção que funciona sem precisar de antibiótico preventivo.",
+   "fonte": "Liang et al., Fishes, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "Sobrevivência <span class=\"hl\">dobrou</span>",
+   "corpo": "No berçário com biofloco e ozônio, a sobrevivência da pós-larva foi de <b>82%</b>. Na água clara sem esse controle, ficou em <b>40%</b>.",
+   "destaque": "Dobrar a sobrevivência no berçário é dobrar quanta pós-larva chega pro viveiro de engorda.",
+   "fonte": "Liang et al., Fishes, 2025"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "04",
+   "manchete": "Menos água trocada, <span class=\"hl\">menos risco</span>",
+   "corpo": "O sistema combinado (biofloco + ozônio) cortou a troca de água em <b>40%</b> e dispensou o antibiótico preventivo no berçário.",
+   "destaque": "Cada troca de água é uma porta aberta pra patógeno entrar. Fechar essa porta é parte do manejo.",
+   "fonte": "Liang et al., Fishes, 2025"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está a água do teu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
