@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Bioflocos",
+   "manchete": "Sem fonte de carbono, <span class=\"hl\">o nitrito bateu 8,15 mg/L</span> no berçário.",
+   "sub": "Com farinha de trigo no biofloco, a sobrevivência chegou a 93%.",
+   "fonte": "Fonte: Khanjani, Eslami & Emerenciano, Aquaculture Reports, 2025, doi:10.1016/j.aqrep.2025.102623"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "01",
+   "manchete": "Troca de água <span class=\"hl\">não é biofloco</span>",
+   "corpo": "No grupo controle (sem farinha de trigo, só troca de água), o nitrogênio amoniacal total ficou em <b>1,14 mg/L</b> e o nitrito em <b>8,15 mg/L</b> — os valores mais altos do estudo (p&lt;0,05).",
+   "destaque": "Trocar água dilui o problema. Biofloco consome o nitrogênio de verdade.",
+   "fonte": "Khanjani et al., Aquaculture Reports, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "Farinha de trigo deu <span class=\"hl\">93% de sobrevivência</span>",
+   "corpo": "Com farinha de trigo em 50% e 75% da ração diária (WF50 e WF75), a sobrevivência ficou entre <b>93,20%</b> e <b>93,83%</b>, e o peso corporal entre <b>9,09 g</b> e <b>9,18 g</b>.",
+   "destaque": "Não precisa de melaço: farinha de trigo também forma biofloco e sustenta o lote.",
+   "fonte": "Khanjani et al., Aquaculture Reports, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "Eficiência alimentar <span class=\"hl\">quase 75%</span>",
+   "corpo": "Nos grupos WF50 e WF75, a eficiência alimentar ficou entre <b>74,11%</b> e <b>74,68%</b>. O controle teve os piores índices de composição corporal (proteína 75,31%, lipídio 6,81% na matéria seca).",
+   "destaque": "Ração melhor aproveitada é ração que sobra no bolso no final do ciclo.",
+   "fonte": "Khanjani et al., Aquaculture Reports, 2025"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "04",
+   "manchete": "Camarão também ficou <span class=\"hl\">mais defendido</span>",
+   "corpo": "O controle teve os menores níveis de lisozima (<b>19 U/mL/min</b>) e fenoloxidase (<b>0,41 U/mL</b>) — enzimas de defesa do camarão. Nos grupos com farinha de trigo, esses índices foram maiores.",
+   "destaque": "Biofloco bem manejado não é só economia: é camarão com mais resistência pro viveiro.",
+   "fonte": "Khanjani et al., Aquaculture Reports, 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta qual fonte de carbono você usa no berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
