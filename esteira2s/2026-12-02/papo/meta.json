@@ -31,5 +31,15 @@
       "youtube"
     ],
     "nota": "movido para a manhã em 11/11 para ficar longe do cartão de frase (sai 17h40-22h30) e do Papo News (20h+)"
-  }
+  },
+  "stories": [
+    {
+      "hora": "12:18",
+      "id": 449270943
+    },
+    {
+      "hora": "20:03",
+      "id": 449270979
+    }
+  ]
 }
