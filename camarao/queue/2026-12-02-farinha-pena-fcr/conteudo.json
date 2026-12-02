@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-na-bandeja.jpg",
+   "editoria": "Alimentação",
+   "manchete": "A ração <span class=\"hl\">mais barata</span> não derrubou o peso do camarão.",
+   "sub": "Farinha de pena hidrolisada trocou parte do farelo de soja e o peso final ficou igual — com conversão alimentar melhor.",
+   "fonte": "Fonte: Bordignon et al., Aquaculture Nutrition, 2026, doi:10.1155/anu/9967265"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "Peso final <span class=\"hl\">ficou igual</span>",
+   "corpo": "Em 50 dias, o camarão da dieta padrão (sem farinha de pena) terminou com <b>10,3 g</b>. Trocando até 5% do farelo de soja por farinha de pena hidrolisada, terminou com <b>10,6 g</b> — sem diferença estatística.",
+   "destaque": "Trocar ingrediente não é sempre perder peso. Nesse teste, não perdeu nada.",
+   "fonte": "Bordignon et al., Aquaculture Nutrition, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "Conversão alimentar <span class=\"hl\">melhorou</span>",
+   "corpo": "A conversão alimentar (FCR) foi de <b>1,22</b> na dieta padrão e caiu para <b>1,02</b> no grupo com 1,25% de farinha de pena — a melhor conversão do estudo.",
+   "destaque": "Cada décimo de FCR é ração que sobra no saco no fim do ciclo.",
+   "fonte": "Bordignon et al., Aquaculture Nutrition, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "03",
+   "manchete": "Mais <span class=\"hl\">biomassa</span>, mesma estrutura",
+   "corpo": "O ganho de biomassa foi de <b>40,6 g</b> por camarão na dieta padrão e chegou a <b>46,0 g</b> no grupo com 1,25% de farinha de pena — mesmo viveiro, mesma água, mesmo tempo de cultivo.",
+   "destaque": "Eficiência de ração é lucro que não depende do preço de venda.",
+   "fonte": "Bordignon et al., Aquaculture Nutrition, 2026"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "04",
+   "manchete": "Até <span class=\"hl\">5%</span>, sem problema",
+   "corpo": "Com a farinha de peixe fixa em 6% na dieta, os pesquisadores testaram de 0% a 5% de farinha de pena no lugar do farelo de soja. Acima de 10%, a digestibilidade dos aminoácidos cai e pode não compensar.",
+   "destaque": "Testar ingrediente alternativo tem limite — e esse estudo mostrou onde ele fica.",
+   "fonte": "Bordignon et al., Aquaculture Nutrition, 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta que ração você está testando no viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
