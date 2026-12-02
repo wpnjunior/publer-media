@@ -1,0 +1,49 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "bmi_scale.jpg",
+   "editoria": "Psiquiatria & Metabolismo",
+   "manchete": "O remédio que<br>cuida da mente<br>também pesa na <span class=\"hl\">balança</span>",
+   "sub": "Maior estudo do tipo já feito: <b>33 mil pessoas</b> em uso de antipsicótico — e uma resposta real sobre qual remédio ajuda mais a perder peso.",
+   "fonte": "Fonte: Obesity Science & Practice, 2026 (Chao et al., PMID 43095653)"
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "01",
+   "manchete": "Um efeito colateral<br>que ninguém <span class=\"hl\">avisa</span>",
+   "corpo": "Antipsicóticos salvam vidas — mas muitos, como <b>clozapina</b> e <b>olanzapina</b>, engordam. E quem mais precisa desse remédio quase nunca entrou nos estudos dos remédios para emagrecer.",
+   "destaque": "Pesquisadores de Johns Hopkins e Drexel cruzaram prontuário eletrônico de mais de 3 milhões de adultos para resolver essa lacuna."
+  },
+  {
+   "foto": "bg_05.jpg",
+   "numero": "02",
+   "manchete": "33 mil pessoas,<br>52 semanas de <span class=\"hl\">dados reais</span>",
+   "corpo": "10.424 pessoas começaram <b>semaglutida ou tirzepatida</b>; 22.788 começaram <b>metformina</b> — todas em uso de antipsicótico. Um ano depois, a diferença de peso foi comparada com ajuste estatístico rigoroso.",
+   "destaque": "Resultado geral: -7,5% de peso com GLP-1 contra -1,7% com metformina (p<0,001) — e o padrão se repetiu em quem tinha diabetes e em quem usava clozapina/olanzapina."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_03.jpg",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">o estudo</span>.",
+   "print": "/tmp/claude-0/-home-user-publer-media/3bc60897-9b7f-56d7-ab6a-d845fa7a73e7/scratchpad/esteira_build/ficha_final.png",
+   "sub": "Publicado na <b>Obesity Science & Practice</b> (Wiley, nov/2026), com pesquisadores de <b>Johns Hopkins</b> e <b>Drexel University</b>."
+  },
+  {
+   "foto": "bmi_tape.jpg",
+   "numero": "03",
+   "manchete": "Dentro da classe,<br>também tem <span class=\"hl\">diferença</span>",
+   "corpo": "Entre os dois GLP-1, a <b>tirzepatida</b> levou vantagem: -10,6% de peso contra -7,0% da <b>semaglutida</b> (p<0,001). A chance de perder 10% ou mais do peso foi <b>2x maior</b> com tirzepatida.",
+   "destaque": "É um estudo observacional — não um ensaio clínico randomizado — então mostra associação forte, não prova definitiva de causa."
+  },
+  {
+   "foto": "peri_consult.jpg",
+   "numero": "04",
+   "manchete": "A conversa que<br>precisa <span class=\"hl\">acontecer</span>",
+   "corpo": "Se você ou alguém da família toma antipsicótico e luta contra o ganho de peso, isso é assunto pra levar ao psiquiatra e ao clínico — junto, não isolado. Trocar ou ajustar remédio é decisão médica, nunca por conta própria.",
+   "destaque": "Os próprios autores pedem cautela: dado de prontuário real-world, sem randomização, exige confirmação em ensaios clínicos.",
+   "fonte": "Fontes: Chao AM et al., Obesity Science & Practice, 2026;12(6):e70206, DOI 10.1002/osp4.70206, PMID 43095653. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
