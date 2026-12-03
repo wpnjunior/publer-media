@@ -1,0 +1,68 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-despesca-monte.jpg",
+   "editoria": "Custo de produção",
+   "manchete": "Você sabe pra onde vai o dinheiro do seu viveiro? <span class=\"hl\">A conta não é a que você imagina.</span>",
+   "sub": "Ração leva 30% do custo do ciclo. Pós-larva, só 5,5%. E mesmo assim é ela que decide o resto.",
+   "fonte": "Fontes: Wang, Chen, Wang, Chang, Zhang & Li, Fishes, 2026, doi:10.3390/fishes11030131"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "Ração come <span class=\"hl\">quase 1/3</span>",
+   "corpo": "Um estudo detalhou o custo real de um ciclo de vannamei em viveiro coberto: a ração sozinha levou <b>30,5%</b> de todo o gasto — o maior item da conta.",
+   "destaque": "Antes de cortar qualquer coisa no viveiro, olhe pra conversão alimentar. É ali que mora a sobra.",
+   "fonte": "Wang et al., Fishes, 2026, doi:10.3390/fishes11030131"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "numero": "02",
+   "manchete": "Terra pesa <span class=\"hl\">quase 16%</span>",
+   "corpo": "O uso da área (aluguel/terra) ficou em <b>15,9%</b> do custo do ciclo — o segundo maior gasto, maior que energia e mão de obra somadas.",
+   "destaque": "Cada metro quadrado de viveiro ocioso é aluguel pago e não cobrado.",
+   "fonte": "Wang et al., Fishes, 2026, doi:10.3390/fishes11030131"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "03",
+   "manchete": "Energia também <span class=\"hl\">entra na conta</span>",
+   "corpo": "Soprador, bomba e aerador levaram <b>6,4%</b> do custo do ciclo nesse estudo. Separado parece pouco; somado à manutenção, já pesa no fechamento de conta.",
+   "destaque": "Aerador ligado sem necessidade é dinheiro saindo do bolso, não só da tomada.",
+   "fonte": "Wang et al., Fishes, 2026, doi:10.3390/fishes11030131"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "04",
+   "manchete": "Pós-larva é <span class=\"hl\">o menor gasto</span>"
+   ,
+   "corpo": "No mesmo levantamento, a pós-larva ficou em só <b>5,5%</b> do custo do ciclo. Mas é ela que carrega a sobrevivência e a conversão que pagam os outros 94,5%.",
+   "destaque": "Economizar no item mais barato da conta pra arriscar os outros 94% não fecha o ciclo.",
+   "fonte": "Wang et al., Fishes, 2026, doi:10.3390/fishes11030131"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "05",
+   "manchete": "A conta fechou com <span class=\"hl\">relação custo-lucro de 60%</span>",
+   "corpo": "Nesse viveiro coberto, o custo total foi de <b>3,56 USD/kg</b> de camarão produzido, contra um preço de venda de <b>5,63 USD/kg</b> — relação custo-lucro de <b>60,47%</b>, com FCR de <b>1,1 a 1,3</b>.",
+   "destaque": "Essa margem não existe sem controle de ração e de sobrevivência desde a pós-larva.",
+   "fonte": "Wang et al., Fishes, 2026, doi:10.3390/fishes11030131"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e faz as contas do seu ciclo com quem entende do assunto.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
