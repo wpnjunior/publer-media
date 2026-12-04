@@ -1,0 +1,53 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "bmi_capa.jpg",
+   "editoria": "Endocrinologia",
+   "manchete": "Existem<br><span class=\"hl\">duas obesidades</span><br>diferentes",
+   "sub": "Um estudo com <b>844 mil adultos</b> em 4 países mostra que o risco de morte muda muito conforme o tipo.",
+   "fonte": "Fonte: Nature, 2026 (Pan A et al.)"
+  },
+  {
+   "foto": "bmi_scale.jpg",
+   "numero": "01",
+   "manchete": "O IMC erra<br>dos dois <span class=\"hl\">lados</span>",
+   "corpo": "Comparado a critérios mais completos, o IMC sozinho <b>superestimou</b> obesidade em até 3,1% das pessoas — e <b>subestimou</b> em até 8,6%.",
+   "destaque": "844.108 adultos em 4 coortes: China, Reino Unido, EUA e Espanha."
+  },
+  {
+   "foto": "bmi_doctor.jpg",
+   "numero": "02",
+   "manchete": "Pré-clínica<br>x <span class=\"hl\">clínica</span>",
+   "corpo": "Desde 2025, a obesidade tem duas faces: <b>pré-clínica</b> (excesso de gordura, órgãos ainda normais) e <b>clínica</b> (excesso de gordura + pelo menos 1 de 18 sinais de disfunção em órgãos — coração, rins, articulações, respiração)."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_05.jpg",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">dado real</span>.",
+   "print": "/home/user/publer-media/fonte_lancet_obesidade_ficha.png",
+   "sub": "Publicado na <b>Nature</b> em novembro de 2026, com dados reais de <b>844 mil pessoas</b> em 4 países."
+  },
+  {
+   "foto": "bg_03.jpg",
+   "numero": "03",
+   "manchete": "O risco<br><span class=\"hl\">não é igual</span>",
+   "corpo": "Quem tem obesidade <b>clínica</b> teve <b>69% mais risco</b> de morte por qualquer causa. Quem tem obesidade <b>pré-clínica</b>, só <b>19% mais risco</b> — comparado a quem não tem obesidade."
+  },
+  {
+   "foto": "bmi_athlete.jpg",
+   "numero": "04",
+   "manchete": "A maioria<br><span class=\"hl\">não piora</span>",
+   "corpo": "Em 10 anos de acompanhamento, a maior parte de quem tinha obesidade pré-clínica continuou sem disfunção de órgão — a progressão para o tipo clínico variou de 8,7% a 22,6% entre os países.",
+   "destaque": "Isso muda a conversa: nem todo excesso de peso pede o mesmo tratamento."
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "05",
+   "manchete": "O que isso<br>muda pra <span class=\"hl\">você</span>",
+   "corpo": "Saber se a sua obesidade é pré-clínica ou clínica ajuda a definir prioridade e intensidade do tratamento — isso só se avalia em consulta, com exames e exame físico.",
+   "fonte": "Fontes: Pan A et al., Nature, 2026 (DOI 10.1038/s41586-026-11237-5) · Rubino F et al., Lancet Diabetes Endocrinol, 2025. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
