@@ -700,9 +700,10 @@
   {
    "id": "alcool-nao-e-sono-e-anestesia",
    "tema": "álcool e sono",
-   "published": false,
-   "slot": null,
-   "caption": "O álcool não é um bom sedativo, é um sedativo curto: adianta o apagar e devolve a conta de madrugada.\nEste conteúdo é educativo e não substitui a consulta médica.\n#alcool #sono #insonia #ansiedade #saudemental"
+   "published": true,
+   "slot": "2026-12-04T21:10:22Z",
+   "caption": "O álcool não é um bom sedativo, é um sedativo curto: adianta o apagar e devolve a conta de madrugada.\nEste conteúdo é educativo e não substitui a consulta médica.\n#alcool #sono #insonia #ansiedade #saudemental",
+   "ig_media": "17966428869251296"
   },
   {
    "id": "a-nota-do-sono-virou-o-problema",
