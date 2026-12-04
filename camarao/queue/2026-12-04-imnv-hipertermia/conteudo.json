@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Doenças e Biossegurança",
+   "manchete": "O vírus não mudou. <span class=\"hl\">A água esquentou.</span>",
+   "sub": "Com IMNV no camarão, subir de 30°C para 33°C derrubou a sobrevivência de 51% para 24%.",
+   "fonte": "Fontes: Za, Zaidy, Sugama, Hasan, Fitriadi, Ihtifazhuddin, Rahayu, Mahariawan & Kamaruddin, World Veterinary Journal, 2026"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "01",
+   "manchete": "Cada grau <span class=\"hl\">custa caro</span>",
+   "corpo": "Camarões infectados com IMNV e mantidos a <b>30°C</b> sobreviveram <b>51,11%</b> em 10 dias. A <b>33°C</b>, a sobrevivência caiu para <b>24,44%</b> — menos da metade.",
+   "destaque": "No camarão já doente, calor a mais é prejuízo a mais.",
+   "fonte": "Za et al., World Veterinary Journal, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "Sem vírus, <span class=\"hl\">quase não morre</span>",
+   "corpo": "O grupo sadio, sem IMNV e também a 30°C, teve <b>97,78%</b> de sobrevivência no mesmo período. O vírus decide se mata; a temperatura decide <b>o tamanho</b> do estrago.",
+   "destaque": "Biossegurança evita o vírus entrar. Controlar a temperatura reduz o estrago se ele já entrou.",
+   "fonte": "Za et al., World Veterinary Journal, 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "numero": "03",
+   "manchete": "O calor <span class=\"hl\">acelera</span> a doença",
+   "corpo": "A 33°C, os primeiros sinais clínicos (perda de apetite, descoloração do músculo) apareceram em só <b>2 dias</b> após a infecção. A 30°C, o mesmo estágio levou <b>5 dias</b> para aparecer.",
+   "destaque": "Viveiro mais quente dá menos tempo para você perceber e agir.",
+   "fonte": "Za et al., World Veterinary Journal, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "Acima de <span class=\"hl\">32°C</span>, o risco dispara",
+   "corpo": "Entre 30°C e 31°C a sobrevivência foi parecida (51% x 49%, sem diferença estatística). Mas a partir de <b>32°C</b> ela caiu pela metade (29% e 24%) — diferença estatisticamente significativa frente ao grupo mais frio.",
+   "destaque": "Nos dias mais quentes, termômetro no viveiro vale tanto quanto o teste de amônia.",
+   "fonte": "Za et al., World Veterinary Journal, 2026"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está a temperatura e a sanidade do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
