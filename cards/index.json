@@ -708,9 +708,10 @@
   {
    "id": "a-nota-do-sono-virou-o-problema",
    "tema": "Medir o sono",
-   "published": false,
-   "slot": null,
-   "caption": "Monitorar o sono ajuda muita gente e piora outra tanta. Quando a nota do aplicativo vira ansiedade, ela deixou de ser informação.\nEste conteúdo é educativo e não substitui a consulta médica.\n#sono #ansiedade #habitos #tecnologia #saude"
+   "published": true,
+   "slot": "2026-12-05T20:52:00Z",
+   "caption": "Monitorar o sono ajuda muita gente e piora outra tanta. Quando a nota do aplicativo vira ansiedade, ela deixou de ser informação.\nEste conteúdo é educativo e não substitui a consulta médica.\n#sono #ansiedade #habitos #tecnologia #saude",
+   "ig_media": "17978566806236943"
   },
   {
    "id": "voce-desistiu-da-dor",
