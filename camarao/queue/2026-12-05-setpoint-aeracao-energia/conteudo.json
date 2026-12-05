@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "editoria": "Aeração",
+   "manchete": "Aerador ligando <span class=\"hl\">cedo demais</span> só gasta energia.",
+   "sub": "Baixar o gatilho de oxigênio de 4,5 para 2,5 mg/L deu o mesmo peso final e a mesma produtividade — com menos custo de luz.",
+   "fonte": "Fontes: Araujo, San Andres, Nguyen, Corby, Rhodes, García, Roy & Davis, Aquaculture, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "O teste: <span class=\"hl\">3 gatilhos</span> de oxigênio",
+   "corpo": "Em <b>16 viveiros de 0,1 ha</b>, com pós-larva estocada a <b>25/m²</b>, o aerador automático foi programado para ligar em três limites diferentes: <b>2,5</b>, <b>3,5</b> e <b>4,5 mg O₂/L</b> de oxigênio dissolvido.",
+   "destaque": "O viveiro de gatilho mais baixo (2,5 mg/L) foi tratado como o de maior risco — por isso ganhou um viveiro extra no teste.",
+   "fonte": "Araujo et al., Aquaculture, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "Peso final <span class=\"hl\">ficou igual</span>",
+   "corpo": "Depois de <b>79 a 81 dias</b> de cultivo, o peso final do camarão foi de <b>33,3 a 33,6 g</b> nos três gatilhos — sem diferença estatística entre eles.",
+   "destaque": "Ligar o aerador mais cedo não fez o camarão crescer mais rápido.",
+   "fonte": "Araujo et al., Aquaculture, 2025"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "03",
+   "manchete": "Produtividade também <span class=\"hl\">não mudou</span>",
+   "corpo": "A produtividade final ficou entre <b>7.500 e 8.500 kg/ha</b> nos três tratamentos, sem diferença significativa — assim como o consumo de ração.",
+   "destaque": "Mais oxigênio de reserva não significou mais camarão colhido.",
+   "fonte": "Araujo et al., Aquaculture, 2025"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "Quem <span class=\"hl\">pagou mais caro</span> foi a conta de luz",
+   "corpo": "O custo com energia elétrica da aeração <b>diferiu de forma significativa</b> entre os gatilhos: quanto mais alto o limite de oxigênio programado, maior o gasto de energia — sem ganho de peso ou produtividade em troca.",
+   "destaque": "Antes de subir o setpoint do aerador automático, pergunte: esse oxigênio extra está pagando a própria conta de luz?",
+   "fonte": "Araujo et al., Aquaculture, 2025"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está a aeração e o manejo de oxigênio do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
