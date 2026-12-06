@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "editoria": "Densidade de estocagem",
+   "manchete": "Mais pós-larva no tanque. <span class=\"hl\">Menos sobrevivência no final.</span>",
+   "sub": "Em tanque, 4 densidades de povoamento (5 a 20 por m³): sobrevivência caiu de 99% para 84% em 60 dias.",
+   "fonte": "Fonte: Huong, Day & Diep, Int J Aquat Biol, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "01",
+   "manchete": "Sobrevivência <span class=\"hl\">despenca</span> depois de um ponto",
+   "corpo": "Pós-larva/juvenil de vannamei em tanque: sobrevivência de <b>99,1%</b> a 5/m³ e <b>97,3%</b> a 10/m³. Subindo para 15 e 20/m³, caiu para <b>90,2%</b> e <b>84,1%</b> em 60 dias.",
+   "destaque": "Dobrar a densidade sem plano derruba a sobrevivência antes de aumentar o lucro.",
+   "fonte": "Huong, Day & Diep, Int J Aquat Biol, 2026"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "02",
+   "manchete": "O camarão também <span class=\"hl\">cresce menos</span>",
+   "corpo": "O peso final caiu de <b>13,6 g</b> (5/m³) e <b>12,8 g</b> (10/m³) para <b>11,0 g</b> (15/m³) e <b>10,6 g</b> (20/m³) no mesmo período de 60 dias.",
+   "destaque": "Camarão apertado demora mais pra chegar ao peso — e tanque mais tempo ocupado custa ração e risco.",
+   "fonte": "Huong, Day & Diep, Int J Aquat Biol, 2026"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "Até onde vale <span class=\"hl\">estocar mais</span>",
+   "corpo": "A produtividade subiu de <b>134 g/m³</b> (5/m³) para <b>191 g/m³</b> (10/m³) — e parou de crescer de verdade: <b>192 g/m³</b> (15/m³) e <b>202 g/m³</b> (20/m³), sem diferença estatística entre as três.",
+   "destaque": "Acima de 10 por m³ você paga o preço em sobrevivência e peso sem ganhar produtividade real.",
+   "fonte": "Huong, Day & Diep, Int J Aquat Biol, 2026"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "O ponto ótimo <span class=\"hl\">não é o máximo</span>",
+   "corpo": "No estudo, <b>10 por m³</b> deu o melhor equilíbrio entre sobrevivência, crescimento e produtividade — sem diferença estatística da densidade mais baixa testada.",
+   "destaque": "Antes de lotar o berçário: essa densidade a mais está virando camarão, ou só risco?"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Povoar certo começa <span class=\"hl\">antes do viveiro</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a densidade que você está planejando pro próximo lote.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
