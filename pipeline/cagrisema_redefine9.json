@@ -1,0 +1,47 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "bmi_capa.jpg",
+   "manchete": "A injeção que<br>tirou <span class=\"hl\">1/5 do peso</span><br>em 68 semanas",
+   "sub": "Estudo com <b>309 adultos</b> testou uma dose menor de um remédio semanal já conhecido — e chegou perto do resultado da dose mais alta.",
+   "fonte": "Fonte: The Lancet Diabetes & Endocrinology, 2026 (estudo REDEFINE 9)"
+  },
+  {
+   "foto": "bmi_doctor.jpg",
+   "numero": "01",
+   "manchete": "Duas doses,<br>um só <span class=\"hl\">resultado</span>",
+   "corpo": "O estudo <b>REDEFINE 9</b> testou o CagriSema — combinação semanal de cagrilintida e semaglutida — em duas doses menores que a padrão, em 309 adultos com obesidade, por <b>68 semanas</b>.",
+   "destaque": "Nenhum participante tinha diabetes: o objetivo era medir o efeito do remédio isoladamente no peso."
+  },
+  {
+   "foto": "bmi_scale.jpg",
+   "numero": "02",
+   "manchete": "Até <span class=\"hl\">21% do peso</span><br>a menos",
+   "corpo": "Com a dose de 1 mg, a perda média de peso foi de <b>21%</b>; com 1,7 mg, <b>20,7%</b> — contra apenas <b>2%</b> no grupo placebo.",
+   "destaque": "95% a 96% de quem usou o remédio perdeu pelo menos 5% do peso, contra 33% no placebo (diferença estatisticamente significativa, p<0,0001)."
+  },
+  {
+   "foto": "bmi_tape.jpg",
+   "numero": "03",
+   "manchete": "O preço de<br><span class=\"hl\">emagrecer rápido</span>",
+   "corpo": "Quase todos os participantes tratados tiveram algum efeito colateral — a maioria <b>gastrointestinal, leve a moderado</b>: náusea, enjoo, prisão de ventre.",
+   "destaque": "Só 3% a 5% abandonaram o estudo por efeito colateral — nível parecido ao do placebo (5%). Nenhuma morte foi registrada."
+  },
+  {
+   "foto": "bg_01_top.jpg",
+   "numero": "04",
+   "manchete": "Ainda não está<br>na <span class=\"hl\">farmácia</span>",
+   "corpo": "O CagriSema ainda não tem aprovação da Anvisa nem do FDA para obesidade — a decisão da agência americana é esperada para o fim de 2026. O estudo foi financiado pela fabricante do remédio, a Novo Nordisk.",
+   "destaque": "Resultado positivo em estudo não significa indicação pra qualquer pessoa — tratamento de obesidade exige avaliação individual."
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "05",
+   "manchete": "O que isso<br>muda pra <span class=\"hl\">você</span>",
+   "corpo": "Se você já trata obesidade com remédio semelhante — ou pensa em começar — essa é uma notícia nova sobre dose e eficácia, não um convite à automedicação.",
+   "fonte": "Fontes: Wharton S et al., Lancet Diabetes Endocrinol, 2026, DOI 10.1016/S2213-8587(26)00275-5 (estudo REDEFINE 9) · Healio, 17/nov/2026. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
