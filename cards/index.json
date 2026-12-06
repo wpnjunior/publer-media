@@ -716,9 +716,10 @@
   {
    "id": "voce-desistiu-da-dor",
    "tema": "normalizar sintoma",
-   "published": false,
-   "slot": null,
-   "caption": "Conviver com o sintoma não é o mesmo que ele ser normal. Este conteúdo é educativo e não substitui a consulta médica. #sintomas #saude #dor #prevencao #medicina"
+   "published": true,
+   "slot": "2026-12-06T20:54:51Z",
+   "caption": "Conviver com o sintoma não é o mesmo que ele ser normal. Este conteúdo é educativo e não substitui a consulta médica. #sintomas #saude #dor #prevencao #medicina",
+   "ig_media": "18658410679028972"
   },
   {
    "id": "vilao-unico-e-mais-facil",
