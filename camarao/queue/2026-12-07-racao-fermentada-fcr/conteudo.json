@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Alimentação e conversão alimentar",
+   "manchete": "Ração fermentada com menos farinha de peixe <span class=\"hl\">salvou mais camarão</span>",
+   "sub": "Em 56 dias, misturar ração fermentada à comercial subiu a sobrevivência de 65% para 88% — mas custou peso e rendimento.",
+   "fonte": "Fonte: Cheng et al., Animal Nutrition, 2025"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "01",
+   "manchete": "A sobrevivência <span class=\"hl\">disparou</span>",
+   "corpo": "Misturando ração fermentada (menos farinha de peixe) com a ração comercial, numa proporção 2:3, a sobrevivência do vannamei subiu de <b>65,48%</b> para <b>88,16%</b> em 56 dias.",
+   "destaque": "Quase 23 pontos percentuais de sobrevivência extra, num lote de cerca de 100 mil camarões, não é detalhe.",
+   "fonte": "Cheng et al., Animal Nutrition, 2025"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "02",
+   "manchete": "Só que o crescimento <span class=\"hl\">ficou atrás</span>",
+   "corpo": "No mesmo período, o peso final caiu de <b>3,14 g</b> (ração só comercial) para <b>1,85 g</b> (com a mistura fermentada) — os dois grupos saíram do mesmo peso inicial, 0,12 g.",
+   "destaque": "Sobreviveu mais camarão, mas cada um cresceu menos: não dá pra julgar só pela sobrevivência.",
+   "fonte": "Cheng et al., Animal Nutrition, 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "A conta do rendimento <span class=\"hl\">fechou pro lado contrário</span>",
+   "corpo": "A produção total caiu de <b>52,55 kg</b> (ração comercial) para <b>41,65 kg</b> (mistura fermentada) no mesmo tanque, e a conversão alimentar piorou de <b>0,96</b> para <b>1,54</b>.",
+   "destaque": "Mais sobrevivência não é mais quilo na balança — a mistura testada gastou mais ração por quilo produzido.",
+   "fonte": "Cheng et al., Animal Nutrition, 2025"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "04",
+   "manchete": "O ganho que passou batido: <span class=\"hl\">menos bactéria na água</span>",
+   "corpo": "Vibrio viridis e Vibrio flavus, bactérias associadas a doença, não aumentaram na água com a ração fermentada — e em alguns pontos do ciclo até caíram frente à ração só comercial.",
+   "destaque": "Antes de trocar a ração do berçário achando que é só sobrevivência: meça peso final e conversão alimentar junto — o pacote inteiro decide se vale a troca.",
+   "fonte": "Cheng et al., Animal Nutrition, 2025"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta que ração você está usando no berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
