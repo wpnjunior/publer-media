@@ -1,0 +1,60 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Berçário intensivo",
+   "manchete": "RAS ou biofloco no berçário? <span class=\"hl\">Um estudo comparou os dois de verdade.</span>",
+   "sub": "56 dias, mesma densidade, dois sistemas fechados: sobrevivência igual, mas um produziu 25% mais camarão por metro cúbico.",
+   "fonte": "Fonte: Barreto et al., Ocean and Coastal Research, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Sobrevivência <span class=\"hl\">não foi quem decidiu</span>",
+   "corpo": "Berçário fechado, mesma densidade (750 camarões/m³), 56 dias: RAS teve <b>86,7%</b> de sobrevivência, biofloco teve <b>84,1%</b>. Diferença sem significância estatística (p=0,21).",
+   "destaque": "Os dois sistemas entregam sobrevivência parecida — a diferença apareceu em outro lugar.",
+   "fonte": "Barreto et al., Ocean and Coastal Research, 2026"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "02",
+   "manchete": "Quem cresceu <span class=\"hl\">mais rápido</span>",
+   "corpo": "No RAS, o camarão terminou com <b>11,22 g</b> contra <b>9,91 g</b> no biofloco. A conversão alimentar também foi melhor: <b>1,42</b> no RAS contra <b>1,89</b> no biofloco.",
+   "destaque": "Menos ração para cada quilo de camarão produzido é dinheiro que fica no bolso.",
+   "fonte": "Barreto et al., Ocean and Coastal Research, 2026"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "25% mais camarão <span class=\"hl\">no mesmo espaço</span>",
+   "corpo": "Produtividade final: <b>10,8 kg/m³</b> no RAS contra <b>8,6 kg/m³</b> no biofloco. Mesmo volume de tanque, mesma densidade de povoamento inicial.",
+   "destaque": "Antes de escolher o sistema do berçário, pergunte quanto camarão cada metro cúbico entrega de verdade.",
+   "fonte": "Barreto et al., Ocean and Coastal Research, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "Mais camarão, <span class=\"hl\">mais resíduo pra filtrar</span>"
+   ,
+   "corpo": "Contra o que parece óbvio: amônia (0,48 vs 0,32 mg/L) e nitrito (0,35 vs 0,22 mg/L) ficaram mais altos no RAS — reflexo da maior biomassa que ele próprio produziu.",
+   "destaque": "Sistema com filtro não dispensa medir água todo dia. Ele só muda o tamanho da conta.",
+   "fonte": "Barreto et al., Ocean and Coastal Research, 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "RAS, biofloco ou viveiro: tudo começa na pós-larva. A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta qual sistema você está usando no berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
