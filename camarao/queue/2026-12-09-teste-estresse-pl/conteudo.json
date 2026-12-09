@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-gigante-na-mao.jpg",
+   "editoria": "Pós-larva",
+   "manchete": "Sua pós-larva aguenta o <span class=\"hl\">choque térmico</span> do transporte?",
+   "sub": "O teste de estresse que separa lote forte de lote fraco — e o banho que melhorou o resultado.",
+   "fonte": "Pontinha et al., Bol. Inst. Pesca, 2024"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "O teste que <span class=\"hl\">separa</span> lote bom de lote fraco",
+   "corpo": "Pós-larva de 16 dias, aclimatada 24h a 28°C e 32 ppt, foi resfriada <b>1°C a cada 15 min</b> até 18°C e <b>1°C a cada 30 min</b> até <b>12,9°C</b> — a temperatura que mata metade do lote (TL50) dessa espécie.",
+   "destaque": "12,9°C é o padrão usado em laboratório pra medir se a PL aguenta estresse. Pergunte se o seu lote passou por isso.",
+   "fonte": "Pontinha et al., Bol. Inst. Pesca, 2024"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "02",
+   "manchete": "Banho de alga <span class=\"hl\">baixou a mortalidade</span> no teste",
+   "corpo": "Antes do choque térmico, pós-larvas ficaram 3h num banho com extrato de alga marrom. Nas doses de <b>100 mg/L de Ascophyllum nodosum</b> e <b>200 mg/L de Sargassum filipendula</b>, a mortalidade ficou estatisticamente menor que no lote sem banho.",
+   "destaque": "Um banho de 3h com a dose certa já muda quanto a pós-larva aguenta o frio do transporte.",
+   "fonte": "Pontinha et al., Bol. Inst. Pesca, 2024"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "A defesa do camarão <span class=\"hl\">também respondeu</span>",
+   "corpo": "Em juvenis alimentados com 0,5% de alga na ração, o título de aglutinação do sangue (defesa imunológica) ficou em <b>10,7 a 10,8</b> contra <b>10,2</b> do grupo sem alga — diferença estatística confirmada (p=0,006).",
+   "destaque": "Não é só sobreviver ao choque: o sistema de defesa também melhora.",
+   "fonte": "Pontinha et al., Bol. Inst. Pesca, 2024"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "Na ração do <span class=\"hl\">juvenil, não repetiu</span>",
+   "corpo": "A mesma alga, só que misturada na ração do juvenil por 10 dias (0,5 a 4%), <b>não mudou</b> a sobrevivência ao choque térmico frente ao controle. O efeito só apareceu no banho da pós-larva.",
+   "destaque": "O que funciona na pós-larva não repete automaticamente no camarão maior — vale testar antes de aplicar em escala.",
+   "fonte": "Pontinha et al., Bol. Inst. Pesca, 2024"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e pergunta como o lote do seu próximo povoamento é acompanhado antes de sair da fazenda.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
