@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Qualidade da água",
+   "manchete": "Seu viveiro aguenta <span class=\"hl\">quanto nitrato</span> antes de travar o crescimento?",
+   "sub": "2.789 mg/L mata metade do lote em 96h. O nível seguro calculado é 10x menor — e o camarão tolera picos por até 20 dias.",
+   "fonte": "Prates et al., Aquaculture, 2024"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "01",
+   "manchete": "O terceiro vilão que <span class=\"hl\">ninguém mede</span>",
+   "corpo": "Amônia e nitrito dão alarme rápido e todo mundo testa. O nitrato é o que sobra depois — se acumula escondido no biofloco sem troca de água, e foi isso que o estudo foi medir: até onde o camarão aguenta antes de travar o crescimento.",
+   "destaque": "Se seu kit de teste só mede amônia e nitrito, o nitrato pode estar subindo sem você ver.",
+   "fonte": "Prates, Okamoto, Holanda, Monserrat, Slater & Wasielesky, Aquaculture 2024;587:740862"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "O número que define o teto: <span class=\"hl\">278,91 mg/L</span>",
+   "corpo": "No teste de toxicidade aguda, a concentração que matou metade do lote em 96h (LC50-96h) foi <b>2.789,11 mg/L</b> de nitrato. Aplicando o fator de segurança padrão (10% do LC50), o nível seguro calculado para o manejo do dia a dia ficou em <b>278,91 mg/L</b>.",
+   "destaque": "Esse é o teto do manejo crônico — dali pra cima, dez vezes menos que a dose que mata em 96h.",
+   "fonte": "Prates et al., Aquaculture, 2024, doi:10.1016/j.aquaculture.2024.740862"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "Até <span class=\"hl\">20 dias</span>, o crescimento não trava",
+   "corpo": "Em bioflocos, camarões ficaram expostos a 139,45 mg/L (metade do nível seguro) e a 278,91 mg/L (o nível seguro cheio) por 10, 20 ou 30 dias. Só os grupos de <b>20 e 30 dias</b> mostraram queda no crescimento — em 10 dias, mesmo acima da metade do limite, não teve diferença.",
+   "destaque": "Um pico de nitrato por poucos dias não é motivo de pânico. Deixar passar de 20 dias, é.",
+   "fonte": "Prates et al., Aquaculture, 2024, doi:10.1016/j.aquaculture.2024.740862"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "Baixou o nitrato? <span class=\"hl\">O camarão devolve o peso</span>",
+   "corpo": "Quando o nitrato foi reduzido depois da fase de estresse, os grupos que passaram pela exposição alta mostraram <b>crescimento compensatório total</b> — empataram em peso com o grupo que nunca teve nitrato alto na água.",
+   "destaque": "Corrigir a água a tempo não é desperdício: dentro da janela certa, o camarão recupera o que perdeu.",
+   "fonte": "Prates et al., Aquaculture, 2024, doi:10.1016/j.aquaculture.2024.740862"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta se você mede nitrato — ou só amônia e nitrito — no seu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
