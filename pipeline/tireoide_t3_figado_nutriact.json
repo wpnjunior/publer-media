@@ -1,0 +1,48 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "bg_01.jpg",
+   "editoria": "Endocrinologia",
+   "manchete": "A tireoide que<br>decide o destino<br>da <span class=\"hl\">gordura</span>",
+   "sub": "Um hormônio que já está no seu exame de sangue pode estar ligado à gordura no fígado — e a ciência começou a provar.",
+   "fonte": "Fonte: Medscape · NutriAct Trial (Eur J Endocrinol, 2024)"
+  },
+  {
+   "foto": "bg_05.jpg",
+   "numero": "01",
+   "manchete": "Não é a <span class=\"hl\">tireoide</span><br>de sempre",
+   "corpo": "O exame de rotina olha o <b>TSH</b>. Um estudo alemão foi atrás de outro dado: o <b>T3 livre</b> — a forma ativa do hormônio da tireoide — e sua proporção com o <b>T4</b>.",
+   "destaque": "NutriAct Trial: 502 adultos de 50 a 80 anos, acompanhados por 36 meses."
+  },
+  {
+   "foto": "bg_01_alt.jpg",
+   "numero": "02",
+   "manchete": "Mais T3,<br>mais gordura no<br><span class=\"hl\">fígado</span>",
+   "corpo": "No início do estudo, quem tinha <b>T3 livre mais alto</b> e maior relação T3/T4 também tinha <b>mais gordura no fígado</b> — mesmo com a tireoide dentro da faixa normal nos exames.",
+   "destaque": "Achado estatisticamente significativo (p=0,03 e p=0,01), mesmo sem disfunção tireoidiana clássica."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_01.jpg",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">estudo</span>.",
+   "print": "/tmp/claude-0/-home-user-publer-media/96cf3ace-1f1a-5b3b-a609-7097a95c7ab2/scratchpad/esteira_build/ficha_raw.png",
+   "sub": "Publicado no <b>European Journal of Endocrinology</b> em 2024, dentro do ensaio clínico alemão <b>NutriAct</b>."
+  },
+  {
+   "foto": "bg_06.jpg",
+   "numero": "03",
+   "manchete": "A dieta mudou<br>o fígado —<br>e o <span class=\"hl\">hormônio</span>",
+   "corpo": "Após 12 meses de intervenção alimentar, os dois grupos perderam gordura no fígado. Quem manteve o <b>T3 mais estável</b> teve a maior melhora.",
+   "destaque": "TSH e T4 livre não mudaram — a diferença apareceu no T3, hormônio que o corpo ajusta rápido conforme a alimentação muda."
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "04",
+   "manchete": "Isso não é<br>licença para<br><span class=\"hl\">se automedicar</span>",
+   "corpo": "Tomar hormônio da tireoide por conta própria para \"acelerar o metabolismo\" tem risco para o coração e os ossos — e não foi isso que o estudo testou. O achado aponta um caminho de pesquisa, não uma receita pronta.",
+   "fonte": "Fontes: Medscape · Sommer-Ballarini M et al., Eur J Endocrinol, 2024;191(2):183-191, DOI 10.1093/ejendo/lvae093, PMID 39049801. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
