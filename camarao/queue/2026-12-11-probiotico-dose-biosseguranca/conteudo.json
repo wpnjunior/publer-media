@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "editoria": "Biossegurança",
+   "manchete": "O berçário não ficou doente. <span class=\"hl\">Ficou sem defesa.</span>",
+   "sub": "Em desafio com Vibrio, dose certa de probiótico levou sobrevivência de 0% para 57,5%. Dose dobrada, só 40%.",
+   "fonte": "Fonte: Appuhami, Bajracharya, Davis & Bruce, J Aquat Anim Health, 2026"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "01",
+   "manchete": "Sem proteção, <span class=\"hl\">não sobrou ninguém</span>",
+   "corpo": "Pós-larva de <b>1 g</b> em biofloco, 56 dias, desafiada depois com <b>Vibrio parahaemolyticus</b>. Sem probiótico, mortalidade de <b>100%</b>. Com a dose certa na água e na ração, caiu para <b>42,5%</b>.",
+   "destaque": "Sem proteção, a vibriose não deixa sobrevivente.",
+   "fonte": "Appuhami et al., 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "Mais probiótico <span class=\"hl\">não é melhor</span>",
+   "corpo": "Dobrar a dose do mesmo probiótico piorou o resultado: mortalidade de <b>60%</b> contra <b>42,5%</b> da dose recomendada. Mais nem sempre protege mais.",
+   "destaque": "Seguir a dose da bula vale mais que 'colocar mais pra garantir'.",
+   "fonte": "Appuhami et al., 2026"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "03",
+   "manchete": "No dia a dia, <span class=\"hl\">parecia tudo igual</span>",
+   "corpo": "Peso final, biomassa e conversão alimentar <b>não mudaram</b> entre os grupos com e sem probiótico no berçário. A diferença só apareceu quando entrou a doença.",
+   "destaque": "Quem só olha o crescimento não vê o que está protegendo o lote.",
+   "fonte": "Appuhami et al., 2026"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "04",
+   "manchete": "O camarão <span class=\"hl\">sofreu menos por dentro</span>",
+   "corpo": "Na dose certa, o gene de defesa contra estresse oxidativo apareceu menos ativado e a diversidade de bactérias boas do intestino subiu — sinais de lote mais preparado.",
+   "destaque": "Biossegurança começa na microbiota do berçário, antes do primeiro sinal de doença.",
+   "fonte": "Appuhami et al., 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está a biossegurança do seu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
