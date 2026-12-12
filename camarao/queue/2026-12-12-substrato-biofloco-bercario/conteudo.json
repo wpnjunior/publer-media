@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-gigante-na-mao.jpg",
+   "editoria": "Bioflocos",
+   "manchete": "O berçário não melhorou com remédio. <span class=\"hl\">Melhorou com superfície.</span>",
+   "sub": "Um enchimento de nylon dentro do tanque de biofloco levou a sobrevivência da pós-larva de 81% para 96,3%.",
+   "fonte": "Fonte: Huang, Cheng, Guo, Zou, Lei, Kuang, Zhou, Yang & Li, Fishes, 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "Mesmo tanque, <span class=\"hl\">mais superfície</span>",
+   "corpo": "Pesquisadores puseram um enchimento de nylon dentro do tanque de biofloco — cobrindo <b>metade</b> da área submersa — com pós-larva de <b>10 dias</b>, 28 dias de berçário, salinidade de 5‰.",
+   "destaque": "Não trocaram o biofloco. Só deram mais lugar pra bactéria boa morar.",
+   "fonte": "Huang et al., Fishes, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "Os números <span class=\"hl\">não deixam dúvida</span>",
+   "corpo": "Com o enchimento no tanque, a sobrevivência subiu de <b>81%</b> para <b>96,3%</b>, a conversão alimentar caiu de <b>0,98</b> para <b>0,76</b>, e a produtividade foi de <b>1,14</b> para <b>1,54 kg/m³</b>.",
+   "destaque": "Três indicadores que pesam no bolso, melhorando juntos no mesmo tanque e com a mesma ração.",
+   "fonte": "Huang et al., Fishes, 2025"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "03",
+   "manchete": "A amônia também <span class=\"hl\">sentiu</span>",
+   "corpo": "A amônia total caiu de <b>0,55</b> para <b>0,43 mg/L</b> no tanque com enchimento. A superfície extra mudou a comunidade de bactérias da água, deixando-a mais variada e com mais bactérias que ajudam.",
+   "destaque": "Até 98% da melhora na água e no crescimento veio dessa mudança na bactéria, não de outro fator.",
+   "fonte": "Huang et al., Fishes, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "04",
+   "manchete": "Pergunta pro seu berçário",
+   "corpo": "Seu tanque de biofloco só tem água e camarão, ou tem alguma superfície extra onde a bactéria boa pode se fixar e crescer?",
+   "destaque": "Metro cúbico vazio por dentro é espaço desperdiçado pra bactéria que protege o lote."
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está montado o seu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
