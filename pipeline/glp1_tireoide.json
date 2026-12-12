@@ -1,0 +1,48 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "peri_doctor2.jpg",
+   "editoria": "Endocrinologia",
+   "manchete": "O exame que<br>virou <span class=\"hl\">alarme</span>",
+   "sub": "Quem começa um <b>GLP-1</b> (semaglutida, tirzepatida) tem mais diagnóstico de câncer de tireoide no 1º ano. O motivo pode não ser o que parece.",
+   "fonte": "Fonte: JAMA Otolaryngology–Head & Neck Surgery (2025) · cobertura Healio"
+  },
+  {
+   "foto": "bg_05.jpg",
+   "numero": "01",
+   "manchete": "A notícia que<br>assustou",
+   "corpo": "Maior estudo do tipo: <b>351.913 adultos</b> com diabetes tipo 2, comparando quem começou um <b>GLP-1</b> com quem usou outro remédio para diabetes.",
+   "destaque": "No 1º ano de tratamento, o diagnóstico de câncer de tireoide foi <b>quase o dobro</b> no grupo GLP-1 (HR 1,85)."
+  },
+  {
+   "foto": "bg_04.jpg",
+   "numero": "02",
+   "manchete": "O detalhe que<br>muda a <span class=\"hl\">leitura</span>",
+   "corpo": "Quem começa GLP-1 faz muito mais <b>ultrassom de tireoide</b> — 2,1% dos pacientes em 12 meses, contra 1,5% em quem usou outro remédio.",
+   "destaque": "Mais exame encontra mais nódulo. Isso aponta pra <b>vigilância</b>, não necessariamente pra mais câncer."
+  },
+  {
+   "foto": "peri_consult.jpg",
+   "numero": "03",
+   "manchete": "No total,<br>o risco <span class=\"hl\">não subiu</span>",
+   "corpo": "Olhando todo o período do estudo — não só o 1º ano — não houve diferença estatística entre usar ou não usar GLP-1 (HR 1,24; o intervalo de confiança cruza o 1).",
+   "destaque": "Depois de 2 anos de uso, o risco medido até foi menor (HR 0,78)."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_03.jpg",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">pesquisa</span>.",
+   "print": "/home/user/publer-media/fonte_glp1_tireoide_ficha.png",
+   "sub": "Publicado na <b>JAMA Otolaryngology–Head & Neck Surgery</b> (2025), o estudo usou dados reais de mais de 350 mil pessoas com diabetes tipo 2."
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "04",
+   "manchete": "O alerta que<br>já <span class=\"hl\">existia</span>",
+   "corpo": "A bula de todo GLP-1 já traz um aviso antigo, sem ligação com este estudo: contraindicado pra quem já teve <b>carcinoma medular de tireoide</b> ou a síndrome <b>NEM2</b> — histórico pessoal ou familiar, não o uso recente do remédio.",
+   "fonte": "Fontes: Brito JP et al., JAMA Otolaryngol Head Neck Surg, 2025;151(3):243-252, DOI 10.1001/jamaoto.2024.4852, PMID 39847346 · cobertura Healio/Endocrine Today, 23/jan/2025. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
