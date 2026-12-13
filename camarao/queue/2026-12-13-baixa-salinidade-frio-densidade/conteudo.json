@@ -1,0 +1,52 @@
+{
+ "marca": ["PAPO DE", "CARCINICULTOR"],
+ "assinatura": {"emblema": "🦐", "nome": "Aqua Cultivo Novaes", "linha": "Pós-larva de vannamei · Jaguaripe-BA"},
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "lago-agua-doce.jpg",
+   "editoria": "Baixa salinidade",
+   "manchete": "Baixa salinidade sozinha não é a vilã. <span class=\"hl\">O frio é que pesa junto.</span>",
+   "sub": "Biofloco a 1,7 ppt no inverno: sobrevivência caiu de 82,81% (75/m²) para 57,52% (301/m²).",
+   "fonte": "Fontes: Santos et al., Annals of Animal Science, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Densidade baixa <span class=\"hl\">venceu</span>",
+   "corpo": "Pós-larva de vannamei em biofloco a <b>1,7 ppt</b>, água de poço, inverno do semiárido (~22°C): com <b>75 camarões/m²</b> a sobrevivência foi <b>82,81%</b>. A 150/m² caiu para <b>59,57%</b> e a 301/m² para <b>57,52%</b>.",
+   "destaque": "Em água doce e no frio, lotar demais custa sobrevivência.",
+   "fonte": "Santos et al., Ann. Anim. Sci., 2026"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "02",
+   "manchete": "Peso e ração <span class=\"hl\">também caíram</span>",
+   "corpo": "No mesmo estudo, o peso final foi de <b>2,46 g</b> (75/m²) para <b>1,54 g</b> (301/m²), e a conversão alimentar piorou de <b>1,32</b> para <b>1,81</b> nas densidades mais altas.",
+   "destaque": "Mais camarão por m² não é engorda melhor nem ração mais barata.",
+   "fonte": "Santos et al., Ann. Anim. Sci., 2026"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "03",
+   "manchete": "Mas a conta <span class=\"hl\">virou</span>",
+   "corpo": "Mesmo com pior sobrevivência e peso, a biomassa final total foi maior na densidade alta: <b>225,78 g</b> (301/m²) contra <b>129,72 g</b> (75/m²) por tanque — mais bocas compensaram o desempenho individual pior.",
+   "destaque": "Densidade alta sacrifica o camarão individual, mas pode render mais quilo total — a escolha é sua.",
+   "fonte": "Santos et al., Ann. Anim. Sci., 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "O frio <span class=\"hl\">somou junto</span>",
+   "corpo": "A água ficou em torno de <b>22°C</b> no estudo — abaixo da faixa ideal de <b>27-30°C</b>. Os autores apontam que baixa salinidade e baixa temperatura juntas, não isoladas, limitaram o desempenho em todas as densidades.",
+   "destaque": "Antes de culpar só a salinidade do poço, confira a temperatura do viveiro.",
+   "fonte": "Santos et al., Ann. Anim. Sci., 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a salinidade e a temperatura do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
