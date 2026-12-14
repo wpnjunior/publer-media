@@ -1,0 +1,50 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "peri_awake.jpg",
+   "editoria": "Sono & Intestino",
+   "manchete": "A bactéria<br>que pode estar<br>ligada ao seu <span class=\"hl\">sono</span>",
+   "sub": "Pesquisadores encontraram um tipo de bactéria do intestino associado à qualidade do sono em quase <b>900 adultos</b> mais velhos.",
+   "fonte": "Fonte: Sleep (2026) · University of Colorado Anschutz"
+  },
+  {
+   "foto": "peri_doctor2.jpg",
+   "numero": "01",
+   "manchete": "869 pessoas,<br>décadas de <span class=\"hl\">dados</span>",
+   "corpo": "O estudo usou dados do <b>Baltimore Longitudinal Study of Aging</b>, coorte americana que acompanha o envelhecimento há décadas. Participantes deram amostra de fezes e relataram o sono; um grupo menor também usou sensor de pulso (actígrafo) para medir o sono objetivamente.",
+   "destaque": "É um estudo transversal: sono e fezes coletados na mesma visita — não dá pra dizer o que vem primeiro."
+  },
+  {
+   "foto": "bg_06.jpg",
+   "numero": "02",
+   "manchete": "Uma bactéria<br>chamada <span class=\"hl\">Eubacterium</span>",
+   "corpo": "Entre quem usou o sensor de sono, <b>48 de 332 pessoas (14,5%)</b> tinham o <i>Eubacterium sp. CAG:251</i> no intestino — bactéria de um grupo conhecido por produzir butirato, ligado à saúde da parede intestinal.",
+   "destaque": "O papel exato dessa bactéria ainda não está confirmado — é uma pista, não uma certeza."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_05.jpg",
+   "editoria": "A fonte",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">estudo</span>.",
+   "print": "/tmp/claude-0/-home-user-publer-media/590387d0-a22f-5777-a3ec-ba1f3ff29e16/scratchpad/esteira/ficha_cu.png",
+   "sub": "Publicado na revista <b>Sleep</b>, com cobertura da University of Colorado Anschutz School of Medicine.",
+   "corpo": "Tilves C et al. <b>Sleep</b>, 2026;49(11):zsag217.<br>DOI 10.1093/sleep/zsag217 · PMID 42570316"
+  },
+  {
+   "foto": "peri_brain.jpg",
+   "numero": "03",
+   "manchete": "O que os<br>números <span class=\"hl\">mostram</span>",
+   "corpo": "Quem tinha mais dessa bactéria dormia com menos interrupções: a cada vez que a eficiência do sono dobrava, a chance de ter a bactéria presente era <b>2,15 vezes maior</b>. A cada 30 minutos a mais acordado durante a noite, essa chance caía quase pela metade (<b>razão 0,49</b>).",
+   "destaque": "O equilíbrio entre as espécies de bactérias pesou mais na qualidade do sono do que a quantidade de tipos diferentes."
+  },
+  {
+   "foto": "peri_calm.jpg",
+   "numero": "04",
+   "manchete": "Calma com<br>o <span class=\"hl\">entusiasmo</span>",
+   "corpo": "Os próprios pesquisadores chamam o achado de exploratório: é <b>associação, não causa</b>. Depois dos ajustes estatísticos mais rigorosos, nenhuma bactéria se manteve significativa — os autores pedem replicação em outros estudos.",
+   "fonte": "Fontes: Tilves C et al., Sleep, 2026;49(11):zsag217, DOI 10.1093/sleep/zsag217, PMID 42570316 · University of Colorado Anschutz School of Medicine. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
