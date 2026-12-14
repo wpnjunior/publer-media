@@ -1,0 +1,66 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-despesca-monte.jpg",
+   "editoria": "Bioflocos",
+   "manchete": "No desafio com Vibrio, o grupo sem preparo morreu <span class=\"hl\">inteiro em 11 dias.</span>",
+   "sub": "Em dois testes com Vibrio, biofloco maduro de palha de arroz, inoculado ANTES do povoamento, levou a sobrevivência de zero a até 93%.",
+   "fonte": "Fonte: Huang et al., Microorganisms, 2026"
+  },
+  {
+   "foto": "camarao-na-bandeja.jpg",
+   "numero": "01",
+   "manchete": "Berçário sem preparo <span class=\"hl\">não resiste</span>",
+   "corpo": "Camarões desafiados com Vibrio em água sem biofloco maduro morreram <b>todos até o dia 11</b> (controle) e <b>até o dia 12</b> (biofloco ainda imaturo).",
+   "destaque": "Jogar o camarão numa água 'crua' contra Vibrio é apostar a perda total do lote.",
+   "fonte": "Huang et al., Microorganisms, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "A diferença foi <span class=\"hl\">preparar antes</span>",
+   "corpo": "Biofloco de palha de arroz, maduro, em baixa salinidade (5‰), <b>inoculado antes</b> de povoar: sobrevivência subiu para <b>41%</b> no dia 24, contra <b>0%</b> do controle.",
+   "destaque": "O biofloco precisa estar pronto ANTES do camarão entrar, não depois que o problema aparece.",
+   "fonte": "Huang et al., Microorganisms, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "Com Vibrio no desafio, <span class=\"hl\">virou de ponta a ponta</span>",
+   "corpo": "Em 14 dias de desafio com Vibrio harveyi: sem biofloco, sobrevivência de <b>40,0%</b> a <b>56,7%</b>. Com biofloco maduro: <b>90,0%</b> a <b>93,3%</b>.",
+   "destaque": "O biofloco maduro protegeu mais do que a ausência do próprio patógeno.",
+   "fonte": "Huang et al., Microorganisms, 2026"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "Água limpa <span class=\"hl\">mesmo na salinidade baixa</span>",
+   "corpo": "A 5‰ de salinidade, o biofloco de palha de arroz zerou a amônia em <b>17 dias</b> e o nitrito em <b>40 dias</b>. Mudando a salinidade de repente, o nitrito voltou a zero em até <b>4 dias</b>.",
+   "destaque": "Biofloco maduro aguenta o estresse do manejo porque já está rodando, pronto pra reagir.",
+   "fonte": "Huang et al., Microorganisms, 2026"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "05",
+   "manchete": "Antes de povoar, <span class=\"hl\">pergunte</span>",
+   "corpo": "Seu berçário já tem biofloco maduro rodando <b>antes</b> da pós-larva entrar, ou você povoa e só depois começa a tratar a água?",
+   "destaque": "Biofloco maduro é seguro contra Vibrio — não é luxo, é prevenção que começa antes do povoamento."
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta se o seu berçário já roda biofloco maduro antes de povoar.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
