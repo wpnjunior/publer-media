@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Custo de produção",
+   "manchete": "A maioria dos viveiros de vannamei <span class=\"hl\">perde dinheiro com o que já tem</span>.",
+   "sub": "Estudo com 256 viveiros: eficiência técnica média de só 0,57 — o viveiro roda abaixo do que podia produzir.",
+   "fonte": "Fonte: Radhakrishnan et al., Aquaculture International, 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "Três jeitos de medir a <span class=\"hl\">mesma perda</span>",
+   "corpo": "Levantamento em <b>256 viveiros</b> semi-intensivos de vannamei mediu a eficiência de três formas: corrigida por viés (<b>0,57</b>), radial (<b>0,60</b>) e por insumo isolado (<b>0,38</b>). As três apontam pro mesmo viveiro rodando abaixo do que podia.",
+   "destaque": "Não é falta de estrutura. É sobra de desperdício no manejo do que você já tem.",
+   "fonte": "Radhakrishnan et al., Aquaculture International, 2025"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "02",
+   "manchete": "A nota mais baixa é a que <span class=\"hl\">dói mais</span>",
+   "corpo": "A medida por insumo isolado (<b>0,38</b>) foi a pior das três. Ela não olha só o resultado do ciclo — mostra o desperdício ração por ração, hora de trabalho por hora, energia por energia.",
+   "destaque": "Olhe insumo por insumo, não só o saldo final do ciclo.",
+   "fonte": "Radhakrishnan et al., Aquaculture International, 2025"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "numero": "03",
+   "manchete": "Quatro números que <span class=\"hl\">empurram a produção pra cima</span>",
+   "corpo": "No levantamento, quatro fatores tiveram efeito positivo e comprovado na produção: tamanho do viveiro, densidade de estocagem, duração do cultivo e taxa de crescimento da pós-larva.",
+   "destaque": "São esses quatro números que valem acompanhar de perto, ciclo a ciclo — não só a conta no fim.",
+   "fonte": "Radhakrishnan et al., Aquaculture International, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "Crescimento lento <span class=\"hl\">também é desperdício</span>",
+   "corpo": "A taxa de crescimento da pós-larva entrou como um dos quatro fatores que mais empurram a produção pra cima. Ela reflete o manejo da água e da ração desde o primeiro dia de viveiro.",
+   "destaque": "Pós-larva que cresce devagar desde o início compromete o resultado final — mesmo em viveiro grande e bem estruturado."
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a densidade e o ciclo do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
