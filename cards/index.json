@@ -732,9 +732,10 @@
   {
    "id": "pistas-de-resistencia-no-exame-de-rotina",
    "tema": "Pistas no exame comum",
-   "published": false,
-   "slot": null,
-   "caption": "Nem todo achado de exame precisa de um especialista diferente. Quando quatro alterações pequenas aparecem no mesmo papel, vale perguntar se existe uma causa comum ligando elas. Este conteúdo é educativo e não substitui a consulta médica. #resistenciainsulinica #exameslaboratoriais #sindromemetabolica #figadogorduroso #saudemetabolica"
+   "published": true,
+   "slot": "2026-12-16T21:23:11Z",
+   "caption": "Nem todo achado de exame precisa de um especialista diferente. Quando quatro alterações pequenas aparecem no mesmo papel, vale perguntar se existe uma causa comum ligando elas. Este conteúdo é educativo e não substitui a consulta médica. #resistenciainsulinica #exameslaboratoriais #sindromemetabolica #figadogorduroso #saudemetabolica",
+   "ig_media": "17925569274461136"
   },
   {
    "id": "ficha-diz-cansaco",
