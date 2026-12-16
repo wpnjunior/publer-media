@@ -1,0 +1,50 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "bmi_athlete.jpg",
+   "editoria": "Obesidade & Exercício",
+   "manchete": "Emagrecer com remédio<br>tem um <span class=\"hl\">efeito colateral</span><br>que o treino evita",
+   "sub": "Mesma dose de tirzepatida, mesmo tanto de peso perdido — mas só quem treinou saiu mais <b>forte</b>.",
+   "fonte": "Fonte: Medscape · Nature Medicine (2026) — estudo T-REx"
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "01",
+   "manchete": "120 pessoas,<br>a mesma <span class=\"hl\">dose</span>",
+   "corpo": "Pesquisadores da University of Western Australia acompanharam <b>120 adultos</b> com sobrepeso ou obesidade, todos em uso de <b>tirzepatida</b>, por <b>40 semanas</b>.",
+   "destaque": "Metade também treinou musculação 3x por semana (adesão de 91%). A outra metade manteve a rotina normal."
+  },
+  {
+   "foto": "bmi_scale.jpg",
+   "numero": "02",
+   "manchete": "O peso perdido<br>foi <span class=\"hl\">igual</span>",
+   "corpo": "No fim das 40 semanas, os dois grupos emagreceram quase a mesma quantidade — <b>22,6 kg</b> sem treino e <b>22,3 kg</b> com treino, sem diferença estatística. A gordura perdida também foi parecida.",
+   "destaque": "A diferença não estava em quanto emagreceu. Estava no que foi embora junto com o peso."
+  },
+  {
+   "foto": "bmi_athlete.jpg",
+   "numero": "03",
+   "manchete": "Quase 5 kg<br>de <span class=\"hl\">músculo</span> a menos",
+   "corpo": "Quem só tomou o remédio perdeu <b>4,67 kg de massa magra</b>. Quem também treinou perdeu <b>3,57 kg</b> — quase 1,1 kg a menos (p&lt;0,001).",
+   "destaque": "A força seguiu o mesmo caminho: sem treino, a força caiu em todos os exercícios testados. Com treino, a força subiu — até +8,6 kg na puxada nas costas."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_05.jpg",
+   "editoria": "A fonte",
+   "manchete": "Não é opinião.<br>É <span class=\"hl\">estudo</span>.",
+   "print": "/tmp/claude-0/-home-user-publer-media/5b7480ad-bd73-59d5-b398-39d0f403886f/scratchpad/esteira/ficha_trex.png",
+   "sub": "Publicado na <b>Nature Medicine</b> em novembro de 2026: ensaio clínico randomizado controlado.",
+   "corpo": "Green DJ et al. <b>Nature Medicine</b>, 2026.<br>DOI 10.1038/s41591-026-04752-5 · PMID 43003902"
+  },
+  {
+   "foto": "bmi_doctor.jpg",
+   "numero": "04",
+   "manchete": "Treino não é<br><span class=\"hl\">complemento</span>.<br>É parte do tratamento",
+   "corpo": "Se você usa ou vai começar um remédio para emagrecer, treino de força com acompanhamento ajuda a proteger o que mais importa a longo prazo: função, força e autonomia — principalmente depois dos 50.",
+   "fonte": "Fontes: Medscape · Green DJ et al., Nature Medicine, 2026, DOI 10.1038/s41591-026-04752-5, PMID 43003902. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
