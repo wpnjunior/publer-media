@@ -1,0 +1,67 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Biossegurança",
+   "manchete": "Densidade alta pediu <span class=\"hl\">10x menos vírus</span> pra infectar o viveiro.",
+   "sub": "Em desafio contínuo com o vírus da mancha branca (WSSV) a 25°C, a densidade mais alta (210 camarões/m²) se infectou com 10 mil cópias do vírus por litro — dez vezes menos do que a densidade baixa precisou.",
+   "fonte": "Fonte: Kim et al., Animals, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Três densidades, <span class=\"hl\">duas temperaturas</span>",
+   "corpo": "O estudo testou camarões a 70, 140 e 210 por m², em água a 25°C ou 30°C, antes de expor ao vírus da mancha branca (WSSV) pela água. Densidade alta já mudou o estresse fisiológico do camarão antes do desafio viral.",
+   "destaque": "Lotar o viveiro mexe na defesa do camarão antes de qualquer doença aparecer.",
+   "fonte": "Kim et al., Animals, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "No banho curto, <span class=\"hl\">só a densidade alta pegou</span>",
+   "corpo": "Com exposição curta a 10 milhões de cópias do WSSV por litro (25°C), só o grupo de 210 camarões/m² se infectou. Nas densidades baixa e média, a mesma dose não foi suficiente.",
+   "destaque": "Numa virada rápida de água contaminada, o viveiro mais lotado é o primeiro a cair.",
+   "fonte": "Kim et al., Animals, 2026"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "Exposição contínua <span class=\"hl\">pede bem menos vírus</span>",
+   "corpo": "Em exposição contínua a 25°C, a dose mínima que infectou foi 100 mil cópias/L na densidade baixa e só 10 mil cópias/L na densidade alta — dez vezes menos vírus bastou.",
+   "destaque": "Quanto mais lotado o viveiro, menos vírus na água é preciso pra começar o problema.",
+   "fonte": "Kim et al., Animals, 2026"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "A 30°C, <span class=\"hl\">precisou de mais vírus</span>",
+   "corpo": "Nas mesmas densidades, a 30°C a dose mínima infectante subiu para 1 milhão (densidade baixa) e 100 mil cópias/L (densidade alta) — dez vezes mais vírus do que a 25°C.",
+   "destaque": "Água mais quente não eliminou o risco, mas a densidade baixa ainda pesou mais do que a temperatura.",
+   "fonte": "Kim et al., Animals, 2026"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "05",
+   "manchete": "O contato <span class=\"hl\">é mais perigoso que a água</span>",
+   "corpo": "Na coabitação (camarão doente junto do lote), a transmissão aconteceu com carga viral menor do que a que precisou pra infectar só pela água, em exposição curta.",
+   "destaque": "Misturar lote novo com o antigo sem separar pesa mais do que a própria água contaminada.",
+   "fonte": "Kim et al., Animals, 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a densidade e a temperatura do seu viveiro antes de povoar.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
