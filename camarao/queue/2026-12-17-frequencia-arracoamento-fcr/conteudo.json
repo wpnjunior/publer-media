@@ -1,0 +1,67 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-despesca-monte.jpg",
+   "editoria": "Alimentação",
+   "manchete": "Dar ração <span class=\"hl\">mais vezes</span> só ajuda quando você já cortou a quantidade",
+   "sub": "Juvenil de Penaeus vannamei, 53 dias: ração a 80% da saciedade com 4 arraçoamentos melhorou a conversão de 1,73 para 1,55 — mas 2 vezes ao dia engordou mais.",
+   "fonte": "Fonte: Espinoza-Ortega et al., Lat. Am. J. Aquat. Res., 2026"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "Com ração à vontade, <span class=\"hl\">2 vezes bastam</span>",
+   "corpo": "Alimentado <b>2x ao dia</b> com ração plena, o juvenil ganhou <b>6,27 g</b> em 53 dias. Alimentado <b>4x ao dia</b>, ganhou só <b>5,76 g</b>. Mais arraçoamento não virou mais peso.",
+   "destaque": "Ração solta à vontade: gaste mão de obra com outra coisa, não com mais arraçoamentos.",
+   "fonte": "Espinoza-Ortega et al., 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "Cortou a ração? <span class=\"hl\">Aí sim, arraçoe mais</span>",
+   "corpo": "Só quando a ração caiu para <b>80% da saciedade</b>, dar em <b>4 vezes</b> baixou a conversão alimentar de <b>1,73</b> (2x/dia) para <b>1,55</b>. O ganho em FCR só apareceu com ração restrita.",
+   "destaque": "Reduziu a quantidade de ração? Fracione mais vezes no dia.",
+   "fonte": "Espinoza-Ortega et al., 2026"
+  },
+  {
+   "foto": "camarao-na-bandeja.jpg",
+   "numero": "03",
+   "manchete": "Economizar ração <span class=\"hl\">custa peso</span>",
+   "corpo": "Com 80% da saciedade, a conversão geral melhorou (<b>1,64</b> contra <b>1,93</b> com ração plena), mas o ganho de peso caiu de <b>6,23 g</b> para <b>5,79 g</b> em 53 dias.",
+   "destaque": "Decida o que pesa mais na sua conta: FCA menor ou camarão mais pesado na despesca.",
+   "fonte": "Espinoza-Ortega et al., 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "Arraçoar de madrugada <span class=\"hl\">não valeu a pena</span>",
+   "corpo": "Dois dos horários testados caíam de madrugada (22h e 4h). Alimentar de noite não melhorou o consumo nem a conversão frente a arraçoar só de dia — o vannamei não intensifica a busca por comida à noite.",
+   "destaque": "Concentre o arraçoamento no horário do dia. Madrugada não compensa a mão de obra.",
+   "fonte": "Espinoza-Ortega et al., 2026"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "05",
+   "manchete": "A sobrevivência <span class=\"hl\">nem sentiu</span>",
+   "corpo": "Em todos os tratamentos — 2x, 4x, 80% ou 100% da saciedade, 47 camarões/m², 53 dias —, a sobrevivência ficou em <b>95 ± 7%</b>, sem diferença entre grupos. O que mudou foi peso e conversão.",
+   "destaque": "Testar frequência e quantidade de ração não arrisca a lotação do teu tanque.",
+   "fonte": "Espinoza-Ortega et al., 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como está o manejo de ração do teu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
