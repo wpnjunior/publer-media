@@ -740,9 +740,10 @@
   {
    "id": "ficha-diz-cansaco",
    "tema": "o motivo real da consulta",
-   "published": false,
-   "slot": null,
-   "caption": "Pedir exame é um jeito socialmente aceito de pedir ajuda. Vale usar a consulta inteira, não só a parte que caberia num laudo.\nEste conteúdo é educativo e não substitui a consulta médica.\n#consulta #saudemental #cansaco #tristeza #clinicamedica"
+   "published": true,
+   "slot": "2026-12-17T18:04:07Z",
+   "caption": "Pedir exame é um jeito socialmente aceito de pedir ajuda. Vale usar a consulta inteira, não só a parte que caberia num laudo.\nEste conteúdo é educativo e não substitui a consulta médica.\n#consulta #saudemental #cansaco #tristeza #clinicamedica",
+   "ig_media": "18662092804017056"
   },
   {
    "id": "o-que-o-ldl-nao-conta",
