@@ -748,9 +748,10 @@
   {
    "id": "o-que-o-ldl-nao-conta",
    "tema": "Colesterol além do LDL",
-   "published": false,
-   "slot": null,
-   "caption": "O LDL é uma estimativa, não a história completa do risco cardiovascular. Não-HDL, apolipoproteína B e uma dosagem única de lipoproteína(a) mudam a régua de quem precisa cuidar cedo.\nEste conteúdo é educativo e não substitui a consulta médica.\n#colesterol #ldl #coracao #exames #medicinapreventiva"
+   "published": true,
+   "slot": "2026-12-18T22:25:37Z",
+   "caption": "O LDL é uma estimativa, não a história completa do risco cardiovascular. Não-HDL, apolipoproteína B e uma dosagem única de lipoproteína(a) mudam a régua de quem precisa cuidar cedo.\nEste conteúdo é educativo e não substitui a consulta médica.\n#colesterol #ldl #coracao #exames #medicinapreventiva",
+   "ig_media": "17871097179675179"
   },
   {
    "id": "internacao-cama-tambem-deixa-sequela",
