@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "reservatorio-agua-redondo.jpg",
+   "editoria": "Aeração",
+   "manchete": "O tamanho da bolha fez o camarão crescer <span class=\"hl\">39% mais</span>",
+   "sub": "Microbolha x bolha grossa no berçário em bioflocos: mesmo ar, 30% menos ração por quilo produzido.",
+   "fonte": "Fontes: Samsuri et al., Aquaculture and Fisheries, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Ar fino bate ar grosso",
+   "corpo": "Berçário em bioflocos, 30 dias: tanque com <b>microbolha</b> manteve <b>9,0-9,1 mg/L</b> de oxigênio na água, contra <b>7,1-7,2 mg/L</b> do tanque com bolha de pedra (airstone).",
+   "destaque": "Oxigênio mais alto não é detalhe: é o primeiro número que puxa o resto do ciclo.",
+   "fonte": "Samsuri et al., 2025"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "02",
+   "manchete": "Camarão maior, ração sobrando",
+   "corpo": "No tanque com microbolha a pós-larva terminou <b>39% mais pesada</b> e com conversão alimentar <b>30% menor</b> (FCR 0,69 x 0,90) do que no tanque com bolha grossa.",
+   "destaque": "Menos ração por quilo de camarão produzido é o que sobra no fim do mês.",
+   "fonte": "Samsuri et al., 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "Reusar a água não quebrou o ciclo",
+   "corpo": "A mesma água de biofloco do <b>1º ciclo</b> foi reaproveitada no <b>2º</b> (só repondo evaporação) e o crescimento do camarão não caiu em nenhuma das duas aerações.",
+   "destaque": "Berçário bem aerado aguenta reusar água sem perder produção.",
+   "fonte": "Samsuri et al., 2025"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "O número é de bancada",
+   "corpo": "Teste em tanque de 150 L, 600 PL/m², não em viveiro comercial. Antes de virar regra pro seu berçário, o tamanho da bolha do seu sistema precisa ser medido.",
+   "destaque": "Vale a pergunta pro teu fornecedor de aeração: que bolha ele está te vendendo?",
+   "fonte": "Samsuri et al., 2025"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como é a aeração do seu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
