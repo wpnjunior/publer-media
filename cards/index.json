@@ -756,9 +756,10 @@
   {
    "id": "internacao-cama-tambem-deixa-sequela",
    "tema": "Internação e imobilidade",
-   "published": false,
-   "slot": null,
-   "caption": "Internação cobra do músculo. Se você acompanha alguém internado, movimento, comida e os óculos entram na conta. Este conteúdo é educativo e não substitui a consulta médica. #longevidade #internacao #idosos #fisioterapia #autonomia"
+   "published": true,
+   "slot": "2026-12-19T20:30:54Z",
+   "caption": "Internação cobra do músculo. Se você acompanha alguém internado, movimento, comida e os óculos entram na conta. Este conteúdo é educativo e não substitui a consulta médica. #longevidade #internacao #idosos #fisioterapia #autonomia",
+   "ig_media": "18127201241068490"
   }
  ]
 }
