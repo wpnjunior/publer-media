@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Doenças e biossegurança",
+   "manchete": "O EHP não morreu no berçário. Só esperou o viveiro pra virar <span class=\"hl\">96,6% positivo</span>",
+   "sub": "Estudo de ciclo completo na Malásia achou o parasita já na pós-larva — e viu a prevalência disparar depois do povoamento.",
+   "fonte": "Fonte: Wan Sajiri, Borkhanuddin & Kua, Diseases of Aquatic Organisms, 2021"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Um ciclo inteiro sob a lupa",
+   "corpo": "Pesquisadores testaram <b>279 amostras</b> por PCR em três estados da Malásia, acompanhando o mesmo lote de <b>Litopenaeus vannamei</b> desde a pós-larva no berçário até 90 dias de viveiro.",
+   "destaque": "Testar só na saída do berçário é a largada — não é o fim da vigilância.",
+   "fonte": "Wan Sajiri et al., 2021"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "02",
+   "manchete": "De detectado a 96,6% positivo",
+   "corpo": "O EHP (<i>Enterocytozoon hepatopenaei</i>) já apareceu em amostras ainda na fase de pós-larva, no berçário. Depois do povoamento no viveiro, a prevalência subiu até <b>96,6%</b> das amostras positivas no ciclo.",
+   "destaque": "Pós-larva com EHP detectado no berçário é alerta máximo, não 'vamos ver depois'.",
+   "fonte": "Wan Sajiri et al., 2021"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "numero": "03",
+   "manchete": "Por que explode dentro do viveiro",
+   "corpo": "Os autores apontam dois suspeitos pro salto: o hábito canibal do próprio camarão, que espalha esporo ao comer camarão infectado, e possíveis hospedeiros ou vetores de EHP já presentes no viveiro antes do povoamento.",
+   "destaque": "Preparar o viveiro antes da pós-larva chegar pesa tanto quanto a qualidade do lote.",
+   "fonte": "Wan Sajiri et al., 2021"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "Não é praga só da sua fazenda",
+   "corpo": "As sequências de EHP achadas no estudo bateram entre <b>91% e 100%</b> de semelhança com variantes já descritas na Índia, Tailândia, Vietnã, Indonésia e América Latina.",
+   "destaque": "É a mesma linhagem circulando em bacias camaroneiras do mundo inteiro — vigilância não pode relaxar.",
+   "fonte": "Wan Sajiri et al., 2021"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e pergunta como é o controle sanitário do nosso berçário antes do lote sair.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
