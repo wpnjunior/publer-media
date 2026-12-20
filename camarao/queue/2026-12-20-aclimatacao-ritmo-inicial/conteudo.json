@@ -1,0 +1,60 @@
+{
+ "marca": ["PAPO DE", "CARCINICULTOR"],
+ "assinatura": {"emblema": "🦐", "nome": "Aqua Cultivo Novaes", "linha": "Pós-larva de vannamei · Jaguaripe-BA"},
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "editoria": "Pós-larva",
+   "manchete": "Sua pós-larva passou bem na aclimatação. <span class=\"hl\">A conta chegou um dia depois.</span>",
+   "sub": "Sobrevivência caiu de 83% para 65% — e a causa foi a pressa nas 4 primeiras horas, não na aclimatação inteira.",
+   "fonte": "Fonte: Magalhães et al., Lat. Am. J. Aquat. Res., 2025"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "01",
+   "manchete": "Dois jeitos de <span class=\"hl\">baixar o sal</span>",
+   "corpo": "Pesquisadores levaram pós-larva de <b>35 para 1 g/L</b> de salinidade em 24h. Um grupo desceu num ritmo <b>constante</b>. Outro baixou <b>rápido logo no início</b> (35→5 g/L em só 4h) e devagar depois.",
+   "destaque": "A diferença entre os dois grupos não apareceu nas primeiras 24h.",
+   "fonte": "Magalhães et al., LAJAR, 2025"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "02",
+   "manchete": "Nas 24h, <span class=\"hl\">parecia tudo igual</span>",
+   "corpo": "Sobrevivência ao fim da aclimatação: <b>88,7%</b> no controle, <b>83,6%</b> no ritmo constante e <b>84,1%</b> no ritmo rápido-no-início. Sem diferença estatística entre os três.",
+   "destaque": "Se você só confere no dia da aclimatação, os três protocolos parecem igualmente bons.",
+   "fonte": "Magalhães et al., LAJAR, 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "24h depois, <span class=\"hl\">a conta chegou</span>",
+   "corpo": "Um dia após a aclimatação: sobrevivência de <b>83,3%</b> no controle e <b>81,1%</b> no ritmo constante, contra só <b>65,5%</b> no grupo que baixou rápido logo no início. Diferença estatisticamente significativa.",
+   "destaque": "O erro não aparece na hora. Aparece 24h depois — quando ninguém mais está de olho na pós-larva.",
+   "fonte": "Magalhães et al., LAJAR, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "O hepatopâncreas <span class=\"hl\">já tinha avisado</span>",
+   "corpo": "No grupo que baixou o sal rápido no início, as células de reserva do hepatopâncreas caíram de <b>5,9</b> para <b>3,2</b> por túbulo, com mais túbulo rompido e dilatado — dano visível antes da queda de sobrevivência.",
+   "destaque": "O tecido denuncia o problema antes da mortalidade aparecer no viveiro.",
+   "fonte": "Magalhães et al., LAJAR, 2025"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "numero": "05",
+   "manchete": "A pressa tem <span class=\"hl\">hora certa de doer</span>",
+   "corpo": "O ritmo rápido só existiu nas <b>4 primeiras horas</b> (35 para 5 g/L). Depois disso, a queda foi tão lenta quanto a do outro grupo. Mesmo assim, o estrago ficou.",
+   "destaque": "Não basta 'baixar devagar'. É baixar devagar desde a primeira hora, principalmente com a salinidade ainda alta.",
+   "fonte": "Magalhães et al., LAJAR, 2025"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como é a aclimatação no teu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
