@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Densidade de estocagem",
+   "manchete": "Quanto mais camarão por metro, <span class=\"hl\">menos cada um pesa</span> no final",
+   "sub": "Treze densidades testadas em dois sistemas: onde lotar o tanque vira prejuízo por camarão.",
+   "fonte": "Fontes: Bajracharya, Roy, García & Davis, North American Journal of Aquaculture, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "No biofloco, <span class=\"hl\">67 venceu 533</span>",
+   "corpo": "Oito densidades testadas, de <b>67 a 533 camarões por m³</b>, 30 dias em biofloco fechado. O maior peso médio — <b>6,0 g</b> — saiu da densidade mais baixa, 67/m³.",
+   "destaque": "Lotar o tanque de biofloco rende mais quilo total, mas cada camarão sai mais leve.",
+   "fonte": "Bajracharya et al., NAJA, 2025"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "02",
+   "manchete": "No viveiro externo, <span class=\"hl\">50 levou vantagem</span>",
+   "corpo": "Cinco densidades, de <b>50 a 400 camarões por m³</b>, 56 dias em sistema mixotrófico ao ar livre. O peso médio mais alto — <b>16,8 g</b> — veio da densidade mais baixa, 50/m³.",
+   "destaque": "Peso de despesca mais alto não combina com tanque lotado, nos dois sistemas.",
+   "fonte": "Bajracharya et al., NAJA, 2025"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "03",
+   "manchete": "Mais biomassa, <span class=\"hl\">pior conversão</span>",
+   "corpo": "Nos dois sistemas, densidade mais alta deu mais <b>biomassa total</b> — mas peso individual menor e <b>FCR pior</b>. No viveiro externo, densidade alta também derrubou a <b>sobrevivência</b>; no biofloco, a sobrevivência ficou estável entre densidades.",
+   "destaque": "Biomassa que sobe não significa lucro por camarão que sobe junto.",
+   "fonte": "Bajracharya et al., NAJA, 2025"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "04",
+   "manchete": "Antes de lotar mais, <span class=\"hl\">decida o que você vende</span>",
+   "corpo": "Quilo total ou camarão graúdo? A pesquisa mostra que densidade alta entrega o primeiro e cobra o segundo — em biofloco fechado ou viveiro aberto.",
+   "destaque": "Povoar com pós-larva de qualidade é a única parte da conta que você controla antes de decidir a densidade."
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a densidade que você está planejando pro próximo povoamento.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
