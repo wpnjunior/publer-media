@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "editoria": "Qualidade da água",
+   "manchete": "Mesmo nitrito alto, <span class=\"hl\">sobrevivência bem diferente</span> entre lotes de pós-larva",
+   "sub": "Família tolerante aguentou quase o dobro de nitrito antes de morrer — a sensível, não.",
+   "fonte": "Fonte: Zhou et al., Animals, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "01",
+   "manchete": "A dose que mata metade <span class=\"hl\">quase dobrou</span>",
+   "corpo": "Em 96 horas de desafio com nitrito, a dose que matou metade do lote (LC50) foi de <b>349,81 mg/L</b> na família sensível e <b>689,84 mg/L</b> na família tolerante.",
+   "destaque": "A mesma água de berçário pode ser segura pra um lote e letal pra outro.",
+   "fonte": "Zhou et al., Animals, 2026, doi:10.3390/ani16111638"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "02",
+   "manchete": "Sobrevivência: <span class=\"hl\">27% contra 75%</span>",
+   "corpo": "Com 600 mg/L de nitrito por 96 horas, a família sensível sobreviveu <b>27,5%</b>; a tolerante, <b>75,0%</b>. Sem nitrito, as duas ficaram em <b>100%</b> de sobrevivência.",
+   "destaque": "O problema não é só a água — é também o lote que você povoou.",
+   "fonte": "Zhou et al., Animals, 2026"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "03",
+   "manchete": "O corpo da pós-larva <span class=\"hl\">também se defende</span>",
+   "corpo": "Na família tolerante, a enzima que regula o sangue (Na+/K+-ATPase) trabalhou mais — <b>17,1 contra 13,5 μmol/h/mg</b> de proteína — e manteve o pH da hemolinfa mais estável (<b>8,0 contra 7,6</b>) sob a mesma dose de nitrito.",
+   "destaque": "Genética de lote decide quem aguenta o estresse da água e quem não aguenta.",
+   "fonte": "Zhou et al., Animals, 2026"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "04",
+   "manchete": "Nitrito alto <span class=\"hl\">não escolhe só a água</span>, escolhe o lote",
+   "corpo": "Parte da resistência ao nitrito já vem na genética da pós-larva — antes mesmo dela cair no seu berçário ou viveiro.",
+   "destaque": "Controlar amônia e nitrito continua sendo obrigação sua. Mas começar com pós-larva de procedência confiável reduz o tamanho do problema."
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como anda a água do seu berçário antes do próximo povoamento.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
