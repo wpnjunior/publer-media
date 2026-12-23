@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Alimentação e biossegurança",
+   "manchete": "Sobrevivência <span class=\"hl\">quase dobrou</span> só trocando a qualidade da ração",
+   "sub": "De 27% pra 59% de sobrevivência na engorda — sem mudar peso, densidade nem água.",
+   "fonte": "Fonte: Bhujel et al., Aquaculture Journal, 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "A ração pode estar <span class=\"hl\">contaminada</span> sem você ver",
+   "corpo": "Grão mal armazenado solta micotoxina de fungo. Ela entra na ração pronta e ninguém percebe pelo cheiro ou pela cor.",
+   "destaque": "Micotoxina não dá defeito visível. Ela mata de forma silenciosa, lote adentro.",
+   "fonte": "Bhujel et al., Aquaculture Journal, 2025, doi:10.3390/aquacj5040019"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "02",
+   "manchete": "De <span class=\"hl\">27% para 59%</span> de sobrevivência",
+   "corpo": "Na engorda de 111 dias, o grupo sem aditivo antimicotoxina sobreviveu 27,3%. Com 2 a 3 g/kg de aditivo na ração, a sobrevivência subiu pra 58,3% e 59,1% — diferença estatística confirmada.",
+   "destaque": "Micotoxina pode derrubar mais camarão do que doença ou densidade errada.",
+   "fonte": "Bhujel et al., Aquaculture Journal, 2025"
+  },
+  {
+   "foto": "camarao-na-bandeja.jpg",
+   "numero": "03",
+   "manchete": "O peso <span class=\"hl\">quase não mudou</span>",
+   "corpo": "Peso final e conversão alimentar ficaram parecidos entre os grupos — FCR de 2,3 para 1,2-1,5, sem diferença estatística. Quem olha só o crescimento não vê o estrago da micotoxina.",
+   "destaque": "Balança enganosa: confira sobrevivência, não só o quanto o camarão cresceu.",
+   "fonte": "Bhujel et al., Aquaculture Journal, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "No desafio com bactéria, a <span class=\"hl\">diferença apareceu</span>",
+   "corpo": "Depois da engorda, os lotes foram desafiados com bactéria patogênica. Sem aditivo, a mortalidade começou no 3º dia. Com aditivo, só no 7º-8º dia — sinal de defesa mais forte.",
+   "destaque": "Ração de qualidade é parte da biossegurança do seu viveiro, não só da engorda.",
+   "fonte": "Bhujel et al., Aquaculture Journal, 2025"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como anda o armazenamento da sua ração antes do próximo povoamento.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
