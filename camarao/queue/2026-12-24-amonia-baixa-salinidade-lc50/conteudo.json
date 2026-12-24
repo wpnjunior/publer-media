@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Baixa salinidade e amônia",
+   "manchete": "A amônia que <span class=\"hl\">mata em 96h</span> é quase a mesma que sobra no seu viveiro",
+   "sub": "Estudo mediu a dose letal de amônia em camarão de baixa salinidade — e ela está perto do que o cultivo intensivo já produz sozinho.",
+   "fonte": "Fonte: Zhao et al., Biology, 2026"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "01",
+   "manchete": "A aclimatação pra baixa salinidade <span class=\"hl\">pode ser segura</span>",
+   "corpo": "No estudo, o camarão foi levado de 25‰ pra 5‰ em 7 dias: caindo 5‰ por dia nos 2 primeiros dias, depois 2‰ por dia. A mortalidade nessa etapa ficou abaixo de 3%.",
+   "destaque": "Baixar salinidade devagar não é o problema. O problema vem depois, com a amônia.",
+   "fonte": "Zhao et al., Biology, 2026, doi:10.3390/biology15161394"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "<span class=\"hl\">42,32 mg/L</span> de amônia mata metade do lote em 96h",
+   "corpo": "Esse foi o LC50 calculado pelos pesquisadores para camarão já adaptado à baixa salinidade (5‰): a concentração de amônia total que derruba metade dos animais em 4 dias.",
+   "destaque": "LC50 não é limite seguro. É a linha de metade do lote morto.",
+   "fonte": "Zhao et al., Biology, 2026, doi:10.3390/biology15161394"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "03",
+   "manchete": "<span class=\"hl\">40 mg/L</span> já é rotina no fim do ciclo",
+   "corpo": "Os próprios autores registram que a amônia total costuma chegar a 40 mg/L no fim de cultivos intensivos — bem perto da dose letal medida no estudo.",
+   "destaque": "Seu viveiro pode estar a poucos mg/L da zona de risco, sem avisar.",
+   "fonte": "Zhao et al., Biology, 2026, doi:10.3390/biology15161394"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "04",
+   "manchete": "O dano <span class=\"hl\">começa em horas</span>, não quando o camarão morre",
+   "corpo": "No sangue do camarão, a defesa antioxidante (glutationa) já caiu de forma significativa com 3 horas de amônia alta. O marcador de dano celular (MDA) subiu a partir de 24h.",
+   "destaque": "Quando aparece camarão boiando, o estrago já vem de horas atrás.",
+   "fonte": "Zhao et al., Biology, 2026, doi:10.3390/biology15161394"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como anda a amônia do seu viveiro antes do próximo povoamento.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
