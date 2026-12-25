@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "editoria": "Bioflocos em alta densidade",
+   "manchete": "Mesma pós-larva, mesma ração: um grupo ficou <span class=\"hl\">81% vivo</span>, o outro só 67%",
+   "sub": "Estudo estocou vannamei a 500 camarões por m³ em biofloco e em água comum — e mediu quem sobreviveu.",
+   "fonte": "Fonte: Gustilatov et al., BIO Web of Conferences, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "01",
+   "manchete": "De <span class=\"hl\">67% pra 81%</span> de sobrevivência, só mudando a água",
+   "corpo": "Pós-larva (PL10) de vannamei foi estocada a 500 camarões por m³, em tanques de 1.000 L, por 56 dias. Sem biofloco, sobrevivência de 67,02%. Com biofloco, 81,24% — diferença estatisticamente significativa.",
+   "destaque": "Em alta densidade, a água que você cria decide quem sobrevive.",
+   "fonte": "Gustilatov et al., BIO Web of Conferences, 2026, doi:10.1051/bioconf/202622101001"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "02",
+   "manchete": "O camarão <span class=\"hl\">não cresceu mais</span>. Só sobreviveu mais",
+   "corpo": "Peso final, ganho de peso e taxa de crescimento ficaram iguais nos dois grupos, sem diferença estatística. O que mudou foi a conversão alimentar: de 1,67 (sem biofloco) para 1,48 (com biofloco).",
+   "destaque": "Biofloco não acelera o crescimento — faz sobrar menos ração e morrer menos camarão.",
+   "fonte": "Gustilatov et al., BIO Web of Conferences, 2026, doi:10.1051/bioconf/202622101001"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "03",
+   "manchete": "O <span class=\"hl\">Vibrio</span> que sobe sozinho na água comum",
+   "corpo": "No fim do ciclo, Vibrio sp. subiu de 10⁴ para 10⁷ UFC/mL no grupo sem biofloco. Com biofloco, ficou entre 10³ e 10⁴ UFC/mL — diferença estatística na água, no hepatopâncreas e no intestino.",
+   "destaque": "Quando o Vibrio sobe sozinho no viveiro, a conta chega como mortalidade.",
+   "fonte": "Gustilatov et al., BIO Web of Conferences, 2026, doi:10.1051/bioconf/202622101001"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "A <span class=\"hl\">defesa do camarão</span> também respondeu à água",
+   "corpo": "No dia 56, o grupo com biofloco teve mais células de defesa no sangue (4,50 milhões de células/mL) e maior atividade de explosão respiratória (0,08/10µL) — além de amônia, nitrito, nitrato e alcalinidade significativamente melhores.",
+   "destaque": "Não é só sobreviver à água ruim. É o sistema imune trabalhando com água melhor.",
+   "fonte": "Gustilatov et al., BIO Web of Conferences, 2026, doi:10.1051/bioconf/202622101001"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como anda a densidade e o biofloco do seu berçário antes do próximo povoamento.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
