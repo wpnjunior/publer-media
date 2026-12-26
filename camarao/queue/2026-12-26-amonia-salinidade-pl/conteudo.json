@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-gigante-na-mao.jpg",
+   "editoria": "Pós-larva · Qualidade da água",
+   "manchete": "Amônia que não mata em água salgada <span class=\"hl\">mata em água doce.</span>",
+   "sub": "Teste de laboratório com pós-larva em 9 salinidades achou um limite de amônia quase 7x mais apertado na ponta mais doce.",
+   "fonte": "Fonte: Kır & Topuz, J World Aquac Soc, 2026, doi:10.1111/jwas.70134"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "O limite de amônia <span class=\"hl\">muda com a água</span>",
+   "corpo": "Em laboratório, pós-larva de ~45 mg foi exposta a amônia em 9 salinidades (0 a 35 ppt). O nível seguro de amônia total (TAN) foi de <b>0,24 mg/L</b> na salinidade mais baixa a <b>1,70 mg/L</b> na mais alta.",
+   "destaque": "Quase 7x de diferença: a mesma amônia que seria segura lá na frente pode estourar o limite no seu berçário mais doce.",
+   "fonte": "Kır & Topuz, J World Aquac Soc, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "02",
+   "manchete": "A parte que <span class=\"hl\">entra no camarão</span>",
+   "corpo": "A amônia não-ionizada (NH3), a fração que realmente atravessa a brânquia, seguiu o mesmo padrão: de <b>0,016 mg/L</b> a <b>0,110 mg/L</b> seguro, do extremo mais doce ao mais salgado.",
+   "destaque": "Medir só pH e amônia total, sem olhar a salinidade, é medir o número errado.",
+   "fonte": "Kır & Topuz, J World Aquac Soc, 2026"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "03",
+   "manchete": "Em baixa salinidade, a margem é <span class=\"hl\">mais curta</span>",
+   "corpo": "O mesmo teste mostrou o consumo de oxigênio da pós-larva subindo com a salinidade — de <b>98,2</b> a <b>136,2 µg O2/mg/h</b> sem nenhuma amônia na água.",
+   "destaque": "Mesmo gastando menos energia na água doce, é ali que a pós-larva aguenta menos amônia.",
+   "fonte": "Kır & Topuz, J World Aquac Soc, 2026"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "04",
+   "manchete": "Antes de povoar, <span class=\"hl\">meça os dois juntos</span>",
+   "corpo": "Salinidade do seu berçário e amônia total da água — juntas, não separadas. Segundo o teste, o limite seguro de uma depende da outra.",
+   "destaque": "Berçário em água doce ou salobra? Controle a amônia com régua mais curta, não com a régua do viveiro salgado."
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a salinidade e a amônia do seu berçário.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
