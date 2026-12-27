@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Qualidade da água",
+   "manchete": "O camarão não gasta oxigênio igual o dia todo. <span class=\"hl\">Gasta mais logo depois que come.</span>",
+   "sub": "Em baixa salinidade, o consumo de oxigênio quase triplicou nos 30 minutos depois da primeira arraçoada.",
+   "fonte": "Fontes: Andam, Int. J. Aquat. Biol., 2025"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "O <span class=\"hl\">teste</span>",
+   "corpo": "Juvenis de <i>Penaeus vannamei</i> (1,34 g) foram testados em <b>4 salinidades</b> (5, 15, 25 e 35 ppt) e <b>2 temperaturas</b> (28°C e 32°C) — em jejum e 30 minutos depois da primeira arraçoada.",
+   "destaque": "O objetivo: medir quanto oxigênio o camarão realmente consome em cada cenário de água.",
+   "fonte": "Andam, Int. J. Aquat. Biol., 2025, doi:10.22034/ijab.v13i1.2365"
+  },
+  {
+   "foto": "camarao-cru-no-gelo.jpg",
+   "numero": "02",
+   "manchete": "Comer <span class=\"hl\">dispara</span> o consumo",
+   "corpo": "Em água de <b>5 ppt a 32°C</b>, o consumo de oxigênio saltou de <b>1,59</b> para <b>4,73 mgO₂/h/g</b> só 30 minutos depois da primeira arraçoada — alta de <b>197%</b>.",
+   "destaque": "A arraçoada não é só ração saindo da sua mão. É oxigênio saindo da água.",
+   "fonte": "Andam, Int. J. Aquat. Biol., 2025"
+  },
+  {
+   "foto": "camarao-na-bandeja.jpg",
+   "numero": "03",
+   "manchete": "Baixa salinidade <span class=\"hl\">custa caro</span>",
+   "corpo": "Na salinidade mais baixa (5 ppt), a pós-larva gastou entre <b>35 e 45 joules/h/g</b> só regulando o sal do corpo — quase <b>5x mais energia</b> que na faixa ideal (25 ppt, 9 joules/h/g).",
+   "destaque": "Energia gasta regulando sal não vira camarão maior na despesca.",
+   "fonte": "Andam, Int. J. Aquat. Biol., 2025"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "A faixa que <span class=\"hl\">sobra energia</span>",
+   "corpo": "Entre <b>15 e 25 ppt</b>, em 28°C ou 32°C, foi onde o camarão gastou menos oxigênio regulando o sal — inclusive depois de comer.",
+   "destaque": "Viveiro fora dessa faixa de salinidade pede mais aeração, principalmente na hora da arraçoada.",
+   "fonte": "Andam, Int. J. Aquat. Biol., 2025, doi:10.22034/ijab.v13i1.2365"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a salinidade do seu viveiro antes da próxima arraçoada.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
