@@ -1,0 +1,48 @@
+{
+ "marca": ["PAPO", "NEWS"],
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "bmi_capa.jpg",
+   "editoria": "Obesidade",
+   "manchete": "Duelo direto:<br>o novo remédio<br><span class=\"hl\">venceu</span>",
+   "sub": "Estudo de fase 3 comparou a retatrutida com a tirzepatida (Mounjaro/Zepbound) lado a lado — e o desafiante emagreceu mais.",
+   "fonte": "Fonte: Eli Lilly · estudo TRIUMPH-5, resultados topline, 07/dez/2026"
+  },
+  {
+   "foto": "bmi_doctor.jpg",
+   "numero": "01",
+   "manchete": "863 pessoas.<br>Mesmo <span class=\"hl\">ringue</span>.",
+   "corpo": "Pela primeira vez, os dois remédios foram testados <b>lado a lado</b>, no mesmo estudo: retatrutida (até 12mg) contra tirzepatida (até 15mg), por <b>80 semanas</b>. Quase metade dos participantes tinha diabetes tipo 2.",
+   "destaque": "Estudo de fase 3, randomizado, duplo-cego — NCT06662383."
+  },
+  {
+   "foto": "bmi_scale.jpg",
+   "numero": "02",
+   "manchete": "A diferença<br>na <span class=\"hl\">balança</span>",
+   "corpo": "No geral, quem usou retatrutida perdeu <b>25,7%</b> do peso, contra <b>20,3%</b> com tirzepatida. Entre quem tinha diabetes tipo 2: 22,8% x 17,3%. Entre quem não tinha: 28,9% x 23,5%.",
+   "destaque": "Em todos os grupos, a vantagem de peso perdido favoreceu a retatrutida."
+  },
+  {
+   "tipo": "prova",
+   "foto": "bg_03.jpg",
+   "manchete": "Não é opinião.<br>É dado <span class=\"hl\">divulgado</span>.",
+   "print": "/tmp/claude-0/-home-user-publer-media/55ddb527-539a-502d-872e-92069a06e9ff/scratchpad/esteira_build/ficha_final.png",
+   "sub": "Resultado anunciado pela <b>Eli Lilly</b> e replicado por veículos médicos como Pharmacy Times, HCPLive e AJMC, em 7 de dezembro de 2026."
+  },
+  {
+   "foto": "bg_02.jpg",
+   "numero": "03",
+   "manchete": "O preço do<br>resultado <span class=\"hl\">maior</span>",
+   "corpo": "Emagrecer mais veio com mais efeito colateral: <b>7,9%</b> abandonaram o tratamento com retatrutida por efeito adverso, contra <b>3,9%</b> com tirzepatida. Náusea, diarreia e vômito foram mais frequentes no grupo retatrutida.",
+   "destaque": "Náusea: 34,2% x 31,8% · Diarreia: 33,0% x 26,9% · Vômito: 18,6% x 13,7%."
+  },
+  {
+   "foto": "bg_07.jpg",
+   "numero": "04",
+   "manchete": "Ainda não<br>está nas <span class=\"hl\">farmácias</span>",
+   "corpo": "São resultados topline, divulgados em comunicado — ainda sem publicação revisada por pares. A Lilly planeja pedir aprovação à FDA para obesidade só no início de 2027; no Brasil, a retatrutida ainda não tem registro.",
+   "fonte": "Fontes: Eli Lilly (estudo TRIUMPH-5, NCT06662383) · Pharmacy Times, HCPLive, AJMC, 07/dez/2026. Conteúdo educativo — não substitui consulta médica."
+  }
+ ]
+}
