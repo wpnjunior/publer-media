@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "editoria": "Densidade de estocagem",
+   "manchete": "Apertar a densidade parecia lucro. <span class=\"hl\">Quase triplicou a mortalidade.</span>",
+   "sub": "Em 21 dias, sobrevivência caiu de 97,95% para 64,19% só por causa da lotação.",
+   "fonte": "Gamberoni et al., Scientific Reports, 2026"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Três densidades, <span class=\"hl\">um teste</span>",
+   "corpo": "Pesquisadores testaram <b>1, 2 e 4 kg de camarão por m²</b>, por 21 dias, todos partindo do mesmo peso inicial (<b>14,73 g</b>).",
+   "destaque": "O teste foi em sistema fechado (RAS), mas o efeito da lotação apertada é o mesmo que o viveiro sente.",
+   "fonte": "Gamberoni et al., Scientific Reports, 2026"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "02",
+   "manchete": "A densidade alta <span class=\"hl\">cobrou caro</span>",
+   "corpo": "Sobrevivência em 21 dias: <b>97,95%</b> na densidade baixa, <b>87,61%</b> na média e só <b>64,19%</b> na alta.",
+   "destaque": "Cada kg a mais por m² é sobrevivência que fica pra trás.",
+   "fonte": "Gamberoni et al., Scientific Reports, 2026"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "A muda é a <span class=\"hl\">hora frágil</span>",
+   "corpo": "Os autores não viram briga à noite, mas suspeitam que a mortalidade bateu junto com a <b>muda</b> — quando o camarão fica mole e vulnerável.",
+   "destaque": "Observe de perto os dias de muda em massa, ainda mais com a densidade apertada.",
+   "fonte": "Gamberoni et al., Scientific Reports, 2026"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "04",
+   "manchete": "Quem sobrevive, <span class=\"hl\">cresce rápido</span>",
+   "corpo": "Depois que todos os lotes foram pra uma lotação mais leve, a sobrevivência empatou (95,91% a 97,65%) e os sobreviventes da densidade alta cresceram mais rápido: taxa de crescimento de <b>0,92%</b> contra <b>0,67%</b> da densidade baixa.",
+   "destaque": "Baixar a densidade na hora certa recupera o lote — mas não traz de volta quem já morreu.",
+   "fonte": "Gamberoni et al., Scientific Reports, 2026"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "manchete": "Próximo povoamento? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a densidade que você pretende povoar.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
