@@ -1,0 +1,59 @@
+{
+ "marca": ["PAPO DE", "CARCINICULTOR"],
+ "assinatura": {"emblema": "🦐", "nome": "Aqua Cultivo Novaes", "linha": "Pós-larva de vannamei · Jaguaripe-BA"},
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-gigante-na-mao.jpg",
+   "editoria": "Alimentação",
+   "manchete": "22% a mais de peso não veio do viveiro. <span class=\"hl\">Veio do saco de ração.</span>",
+   "sub": "Um estudo isolou só o ômega-3 (EPA+DHA) da ração e mediu o que ele muda no camarão — do peso final à resistência ao choque de sal.",
+   "fonte": "Fontes: Arnott, Santigosa, Rocha, Dias & Carr, Aquaculture Nutrition, 2026"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "O mesmo camarão, <span class=\"hl\">duas rações</span>",
+   "corpo": "Camarões de 1,5 g comeram por <b>84 dias</b>. Só mudou um item da ração: o nível de ômega-3 (EPA+DHA), de 0,4% a 1,7% do alimento.",
+   "destaque": "Mesma proteína, mesma energia na ração — só o ômega-3 mudou.",
+   "fonte": "Arnott et al., Aquaculture Nutrition, 2026, doi:10.1155/anu/1209303"
+  },
+  {
+   "foto": "camarao-na-bandeja.jpg",
+   "numero": "02",
+   "manchete": "Quem comeu pouco ômega-3 <span class=\"hl\">ficou pra trás</span>",
+   "corpo": "Com a ração mais pobre em ômega-3, o camarão chegou a <b>21,2 g</b>. Com 1% ou mais de EPA+DHA, chegou a <b>25,5-25,9 g</b> — até <b>22% a mais de peso</b> no mesmo período.",
+   "destaque": "Dois camarões, mesma idade, mesmo viveiro: o que diferencia é o que veio no saco da ração.",
+   "fonte": "Arnott et al., Aquaculture Nutrition, 2026, p<0,001"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "A conversão também <span class=\"hl\">melhorou</span>",
+   "corpo": "A conversão alimentar caiu de <b>1,27</b> (ração mais pobre em ômega-3) para <b>1,14</b> (ração com 1% ou mais de EPA+DHA) — menos ração por quilo de camarão produzido.",
+   "destaque": "Ração mais cara em ômega-3 pode sair mais barata no FCR.",
+   "fonte": "Arnott et al., Aquaculture Nutrition, 2026, p<0,001"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "04",
+   "manchete": "E na hora do <span class=\"hl\">choque</span>?",
+   "corpo": "Depois de um choque de salinidade (de 25,6 ppt a quase água doce, 1,9 ppt), em 24h os grupos com mais ômega-3 na ração sobreviveram significativamente mais que o grupo mais pobre.",
+   "destaque": "O ômega-3 da ração não aparece só na balança — aparece na hora que o camarão mais precisa aguentar estresse.",
+   "fonte": "Arnott et al., Aquaculture Nutrition, 2026, p=0,002"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "05",
+   "manchete": "Pergunta pro seu <span class=\"hl\">fornecedor de ração</span>",
+   "corpo": "Peça a ficha técnica: quanto de óleo marinho ou ômega-3 (EPA+DHA) a ração declara. Pouco ômega-3 pode estar custando peso e resistência que você nem está enxergando no viveiro.",
+   "destaque": "Camarão que parece igual no saco pode estar comendo rações bem diferentes por dentro."
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como anda a ração e o berçário do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
