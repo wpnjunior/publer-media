@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Doenças e biossegurança",
+   "manchete": "Não foi a água do seu viveiro. <span class=\"hl\">A pós-larva já chegou doente.</span>",
+   "sub": "Doença nova (TPD) confirmada fora da China: 851 bactérias por mililitro já matam metade do lote jovem.",
+   "fonte": "Fontes: Dinh-Hung, Mai, Matthews, Wright & Dhar, PLOS ONE, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "Uma dose <span class=\"hl\">pequena</span> demais",
+   "corpo": "Pesquisadores desafiaram pós-larva de <b>15 dias</b> com uma bactéria nova, a <i>Vibrio parahaemolyticus</i> da doença da pós-larva translúcida (TPD). Só <b>851 UFC/mL</b> já mataram <b>metade</b> do lote em 96 horas.",
+   "destaque": "851 UFC/mL é uma dose baixíssima — do tamanho que passa despercebido numa água mal tratada.",
+   "fonte": "Dinh-Hung et al., PLOS ONE, 2025"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "02",
+   "manchete": "A idade <span class=\"hl\">protege</span>",
+   "corpo": "Na mesma bactéria, a pós-larva de <b>30 dias</b> aguentou bem mais: na dose de <b>10 mil UFC/mL</b>, morreu só <b>20%</b>. Na PL de 15 dias, a dose mais baixa testada (100 UFC/mL) já matou <b>35%</b>.",
+   "destaque": "Pós-larva mais velha chega ao seu viveiro com mais estrada contra bactéria.",
+   "fonte": "Dinh-Hung et al., PLOS ONE, 2025"
+  },
+  {
+   "foto": "lago-agua-doce.jpg",
+   "numero": "03",
+   "manchete": "Nem toda <span class=\"hl\">Vibrio</span> é igual",
+   "corpo": "Os mesmos pesquisadores testaram uma bactéria parecida, a <i>Vibrio alginolyticus</i>, sem o gene da TPD. Na dose mais alta do estudo, ela matou só <b>7,5%</b> da pós-larva — longe dos quase 100% da bactéria certa.",
+   "destaque": "Ver \"Vibrio\" no laudo não diz nada sozinho. Quem mata é a cepa, não o nome do gênero.",
+   "fonte": "Dinh-Hung et al., PLOS ONE, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "04",
+   "manchete": "Doença nova, <span class=\"hl\">sem sinal visível</span>",
+   "corpo": "Essa cepa já matava na China. O estudo confirma, pela primeira vez, o mesmo problema fora do país — e nas 96 horas de desafio, a pós-larva doente <b>não escureceu</b>: o sinal que todo produtor aprendeu a procurar não apareceu.",
+   "destaque": "Pergunte sempre a idade do lote e a procedência de quem vende a sua pós-larva."
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e pergunta a idade e a procedência do lote antes de povoar.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
