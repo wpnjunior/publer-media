@@ -1,0 +1,52 @@
+{
+ "marca": ["PAPO DE", "CARCINICULTOR"],
+ "assinatura": {"emblema": "🦐", "nome": "Aqua Cultivo Novaes", "linha": "Pós-larva de vannamei · Jaguaripe-BA"},
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "editoria": "Berçário em bioflocos",
+   "manchete": "Pós-larva do berçário saiu <span class=\"hl\">55% mais pesada</span> só com uma alga a mais na água",
+   "sub": "Estudo testou adicionar uma microalga no biofloco do berçário e comparou o peso final da pós-larva de vannamei.",
+   "fonte": "Fonte: de Abreu et al., Spanish Journal of Agricultural Research, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "01",
+   "manchete": "Mesma ração, mesmo tanque — só mudou a <span class=\"hl\">frequência da alga</span>",
+   "corpo": "Pós-larva (PL10, ~5 mg) foi estocada a 3.000 PL por m³ em biofloco, por 35 dias. Quatro grupos: um sem a microalga Navicula sp. e três recebendo a mesma microalga a cada 5, 10 ou 15 dias.",
+   "destaque": "A pós-larva comeu a mesma ração em todos os grupos. Só a água do berçário mudou.",
+   "fonte": "de Abreu et al., Spanish Journal of Agricultural Research, 2025, doi:10.5424/sjar/2025232-20765"
+  },
+  {
+   "foto": "camarao-agua-doce-detalhe.jpg",
+   "numero": "02",
+   "manchete": "De <span class=\"hl\">0,33 g pra 0,51 g</span> no fim do berçário",
+   "corpo": "Sem a microalga, a pós-larva saiu do berçário com 0,33 g. Recebendo Navicula sp. a cada 10 dias, saiu com 0,51 g — quase 55% mais pesada — e o rendimento do tanque subiu de 0,92 para 1,41 kg por m³.",
+   "destaque": "Pós-larva mais pesada sai do berçário mais forte pro povoamento.",
+   "fonte": "de Abreu et al., Spanish Journal of Agricultural Research, 2025, doi:10.5424/sjar/2025232-20765"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "03",
+   "manchete": "A sobrevivência <span class=\"hl\">não mudou nada</span> — e isso também é dado",
+   "corpo": "Sobrevivência ficou entre 92,00% e 93,33% nos quatro grupos, sem diferença estatística. Conversão alimentar variou de 1,57 (sem a alga) a 1,13 (a cada 10 dias), também sem diferença comprovada entre os grupos.",
+   "destaque": "O ganho não veio de sobreviver mais nem de gastar mais ração. Veio da alga certa no ritmo certo.",
+   "fonte": "de Abreu et al., Spanish Journal of Agricultural Research, 2025, doi:10.5424/sjar/2025232-20765"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "04",
+   "manchete": "Por que os autores recomendam <span class=\"hl\">a cada 10 dias</span>, não a cada 5",
+   "corpo": "A cada 5 dias o peso final também subiu (0,44 g), bem perto do resultado de 10 dias (0,51 g). Produzir a microalga com mais frequência custa mais caro — por isso os autores recomendam o ritmo de 10 dias.",
+   "destaque": "Mais frequência nem sempre compensa. O estudo pesou o resultado contra o custo de produzir a alga.",
+   "fonte": "de Abreu et al., Spanish Journal of Agricultural Research, 2025, doi:10.5424/sjar/2025232-20765"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como anda o berçário antes do próximo povoamento.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
