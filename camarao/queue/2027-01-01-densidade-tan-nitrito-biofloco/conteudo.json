@@ -1,0 +1,59 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "editoria": "Densidade de estocagem",
+   "manchete": "Povoar mais apertado <span class=\"hl\">rende mais quilo.</span>",
+   "sub": "Mas a amônia, o nitrito e a morte sobem junto. O que mostrou o teste com 4 densidades em biofloco.",
+   "fonte": "Fontes: Xu et al., Fishes, 2025"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "01",
+   "manchete": "De 200 pra 800 por m³, <span class=\"hl\">2,5x mais quilo</span>",
+   "corpo": "Em 56 dias de biofloco com troca de água limitada, a produtividade subiu de <b>3,62 kg/m³</b> (200/m³) para <b>9,09 kg/m³</b> (800/m³).",
+   "destaque": "Mais camarão por metro cúbico é mais quilo na balança no fim do ciclo.",
+   "fonte": "Xu et al., Fishes, 2025"
+  },
+  {
+   "foto": "camarao-gigante-na-mao.jpg",
+   "numero": "02",
+   "manchete": "O ganho vem com <span class=\"hl\">desconto</span>",
+   "corpo": "Na densidade mais alta, a sobrevivência caiu de <b>94,6% para 79,8%</b> e o camarão saiu <b>26% mais leve</b> (19,14g para 14,12g).",
+   "destaque": "Mais apertado cresce menos e morre mais — o quilo a mais não é de graça.",
+   "fonte": "Xu et al., Fishes, 2025"
+  },
+  {
+   "foto": "reservatorio-agua-redondo.jpg",
+   "numero": "03",
+   "manchete": "A água avisa <span class=\"hl\">antes da mortandade</span>",
+   "corpo": "Na densidade mais alta, a amônia total (TAN) bateu pico de <b>2,3 mg/L</b> e o nitrito, <b>4,2 mg/L</b> — bem acima das densidades baixas.",
+   "destaque": "Povoou mais apertado? A rotina de medir TAN e nitrito tem que ficar mais curta.",
+   "fonte": "Xu et al., Fishes, 2025"
+  },
+  {
+   "foto": "camarao-despesca-monte.jpg",
+   "numero": "04",
+   "manchete": "A ração também <span class=\"hl\">sente</span>",
+   "corpo": "A conversão alimentar piorou de <b>1,12</b> (200/m³) para <b>1,29</b> (800/m³): mais ração pra cada quilo de camarão produzido.",
+   "destaque": "Densidade alta sem controle de água rigoroso pesa no bolso da ração também.",
+   "fonte": "Xu et al., Fishes, 2025"
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Vai povoar mais apertado? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta a densidade e a troca de água do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
