@@ -1,0 +1,58 @@
+{
+ "marca": [
+  "PAPO DE",
+  "CARCINICULTOR"
+ ],
+ "assinatura": {
+  "emblema": "🦐",
+  "nome": "Aqua Cultivo Novaes",
+  "linha": "Pós-larva de vannamei · Jaguaripe-BA"
+ },
+ "slides": [
+  {
+   "tipo": "capa",
+   "foto": "camarao-gigante-na-mao.jpg",
+   "editoria": "Genética",
+   "manchete": "A genética que <span class=\"hl\">ganha no tanque</span> pode perder no seu viveiro.",
+   "sub": "Estudo com 40.862 camarões: herdabilidade do peso quase dobrou no viveiro (0,68) em relação ao tanque (0,37).",
+   "fonte": "Fontes: Tran Thi Mai Huong et al., J Mar Sci Eng, 2024"
+  },
+  {
+   "foto": "tanques-retangulares-vista-de-cima.jpg",
+   "numero": "01",
+   "manchete": "O ambiente <span class=\"hl\">muda a nota</span>",
+   "corpo": "Um programa de melhoramento de <b>L. vannamei</b> avaliou <b>259 famílias</b> e <b>40.862 camarões</b>, metade em tanque, metade em viveiro, nas mesmas gerações.",
+   "destaque": "A herdabilidade do peso foi 0,68 no viveiro e só 0,37 no tanque — o ambiente muda o que a genética revela.",
+   "fonte": "Tran Thi Mai Huong et al., J Mar Sci Eng, 2024"
+  },
+  {
+   "foto": "tanque-redondo-vista-aerea.jpg",
+   "numero": "02",
+   "manchete": "O campeão do tanque <span class=\"hl\">pode perder</span> lá fora",
+   "corpo": "Numa das gerações avaliadas, a correlação genética entre o desempenho no tanque e no viveiro foi <b>negativa</b> (-0,15).",
+   "destaque": "Na prática: o camarão que mais cresceu no tanque não era o mesmo que mais cresceria no viveiro.",
+   "fonte": "Tran Thi Mai Huong et al., J Mar Sci Eng, 2024"
+  },
+  {
+   "foto": "viveiros-campo-verde-aereo.jpg",
+   "numero": "03",
+   "manchete": "Manejo parecido <span class=\"hl\">aproxima</span> o resultado",
+   "corpo": "Na geração seguinte, os pesquisadores padronizaram <b>densidade, aeração, água e ração</b> entre tanque e viveiro.",
+   "destaque": "A correlação entre os dois ambientes subiu para 0,65 — ainda não é igual, mas ficou bem mais confiável.",
+   "fonte": "Tran Thi Mai Huong et al., J Mar Sci Eng, 2024"
+  },
+  {
+   "foto": "lagoa-na-mata.jpg",
+   "numero": "04",
+   "manchete": "A pergunta que vale <span class=\"hl\">antes de comprar</span>",
+   "corpo": "Pergunte pro fornecedor: a seleção genética da sua pós-larva foi testada em <b>tanque de laboratório</b> ou em condição parecida com o <b>seu viveiro</b>?",
+   "destaque": "Genética boa no papel pode não ser a genética boa pro seu sistema de cultivo."
+  },
+  {
+   "foto": "viveiros-por-do-sol-aereo.jpg",
+   "manchete": "Próximo lote? <span class=\"hl\">Fala com quem produz.</span>",
+   "corpo": "A Aqua Cultivo Novaes produz pós-larva de <b>Litopenaeus vannamei</b> em Jaguaripe-BA. Chama no direct e conta como é o ambiente do seu viveiro.",
+   "destaque": "@aquacultivonovaes · direct aberto"
+  }
+ ]
+}
